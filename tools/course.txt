@@ -1,0 +1,940 @@
+@app
+name: 101% Psychology
+short: 101% Psych
+slug: psych101
+textbook: OpenStax Psychology 2e
+description: A trivia-style study game for introductory psychology, built from OpenStax Psychology 2e.
+version: 1.0.0
+figure_label: OpenStax Figure
+bone_groups: no
+@unit ch1 | Unit 1 - Introduction to Psychology
+@deck ch1-schools | Early Schools of Thought | Name the term. | kind=term
+Psychology | | Scientific study of the mind and behavior.
+Ology | -ology | Word ending that means "the scientific study of."
+Empirical method | | Gaining knowledge by observing and testing, not by argument or authority alone.
+American Psychological Association | apa | Main professional organization for U.S. psychologists.
+Structuralism | | Wundt and Titchener's school: break conscious experience into basic parts.
+Introspection | | Looking inward to examine and describe your own conscious experience.
+Functionalism | | William James's school: how mental activity helps an organism adapt.
+Psychoanalytic theory | psychoanalysis | Freud's focus on how the unconscious shapes conscious behavior.
+Behaviorism | | Watson and Skinner's focus on observable behavior and how to control it.
+Humanism | humanistic psychology | View stressing the inborn potential for good and growth in all people.
+Cognitive psychology | | Study of thoughts and how they relate to experience and action.
+Clinical psychology | | Area that diagnoses and treats psychological disorders.
+Counseling psychology | | Area that helps psychologically healthy people improve their emotional, social and work lives.
+@deck ch1-areas | Modern Areas and Careers | Name the term. | kind=term
+Biopsychology | biological psychology | Study of how biology, such as the brain and genes, influences behavior.
+Biopsychosocial model | | Health comes from biology, psychology and social factors interacting.
+Developmental psychology | | Scientific study of change and growth across the lifespan.
+Personality psychology | | Study of the thought and behavior patterns that make each person unique.
+Personality trait | trait | A consistent pattern of thinking and behaving.
+Forensic psychology | | Applying psychology to the legal and justice system.
+Sport and exercise psychology | sport psychology | How mental and emotional factors affect athletic performance.
+PhD | doctor of philosophy; ph.d. | Research-focused doctoral degree from a college of arts and sciences.
+PsyD | doctor of psychology; psy.d. | Doctoral degree focused on clinical practice more than research.
+Dissertation | | Long paper reporting the research done for a doctoral degree.
+Postdoctoral training program | postdoc | Supervised research work taken after finishing a doctorate.
+@unit ch2 | Unit 2 - Psychological Research
+@deck ch2-science | Science and Reasoning | Name the term. | kind=term
+Empirical | | Based on objective evidence anyone can observe again and again.
+Fact | | Objective, verifiable observation backed by research evidence.
+Opinion | | Personal judgment or attitude that may or may not be accurate.
+Theory | | Well-developed set of ideas that explains observed phenomena.
+Hypothesis | hypotheses | Testable prediction, often worded as an if-then statement.
+Falsifiable | | Able to be proven wrong by experimental results.
+Deductive reasoning | deduction | Predicting specific results from a general premise.
+Inductive reasoning | induction | Drawing general conclusions from specific observations.
+Confirmation bias | | Tendency to ignore evidence that goes against what you believe.
+Participants | participant; subjects | The people who take part in a psychological study.
+Population | | The whole group of individuals the researchers want to know about.
+Sample | | The subset of individuals actually chosen from the larger group.
+@deck ch2-methods | Research Methods | Name the term. | kind=term
+Clinical or case study | case study; clinical study | In-depth observational research on one or a few people.
+Naturalistic observation | | Watching behavior where it normally happens, without interfering.
+Observer bias | | Observations skewed to match what the watcher expects.
+Inter-rater reliability | interrater reliability | How well different observers agree when recording the same event.
+Survey | | Questionnaire that lets researchers collect data from many people.
+Archival research | | Answering research questions using past records or data sets.
+Longitudinal research | longitudinal study | Measuring the same people repeatedly over a long period.
+Cross-sectional research | cross-sectional study | Comparing different age groups or segments at one point in time.
+Attrition | | Loss of participants who drop out of a study over time.
+Correlation | | Relationship in which one variable changes as another does.
+Positive correlation | | Two variables move in the same direction.
+Negative correlation | | As one variable goes up, the other goes down.
+Correlation coefficient | r | Number from -1 to +1 showing a relationship's strength and direction.
+Illusory correlation | | Believing two things are related when they are not.
+Cause-and-effect relationship | cause and effect; causation | One variable changes another; only an experiment can show this.
+Confounding variable | confound | Outside factor that affects both variables and can fake a causal link.
+@deck ch2-experiments | Experiments and Statistics | Name the term. | kind=term
+Experimental group | | Group that receives the manipulation being tested.
+Control group | | Comparison group that does not receive the manipulation.
+Independent variable | iv | Variable the experimenter manipulates or controls.
+Dependent variable | dv | Variable measured to see the effect of the manipulation.
+Operational definition | | Exact description of how variables will be measured and manipulated.
+Experimenter bias | | Researcher expectations skewing a study's results.
+Single-blind study | single blind | Participants don't know their group, but the researcher does.
+Double-blind study | double blind | Neither researchers nor participants know who is in which group.
+Placebo effect | placebo | Expectations alone change what a person experiences.
+Random sample | | Every member of the population has an equal chance of being picked.
+Random assignment | | Every participant has an equal chance of landing in either group.
+Generalize | generalization | Applying results from a sample to the larger population.
+Statistical analysis | statistics | Tells how likely a group difference is due to chance.
+Reliability | | Consistency and reproducibility of a result.
+Validity | | Whether a result truly measures what it is meant to measure.
+Replicate | replication | Repeat an experiment with new samples to check reliability.
+Peer-reviewed journal article | peer review; peer reviewed article | Paper checked by other expert scientists before publication.
+@deck ch2-ethics | Research Ethics | Name the term. | kind=term
+Institutional Review Board | irb | Committee that reviews research proposals involving human participants.
+Institutional Animal Care and Use Committee | iacuc | Committee that reviews research proposals involving animals.
+Informed consent | | Telling participants the procedures and risks, then getting their agreement.
+Deception | | Purposely misleading participants to keep a study valid.
+Debriefing | | Telling participants the full truth about a study once it ends.
+Tuskegee syphilis study | tuskegee study; tuskegee | Unethical study that withheld treatment from Black men with syphilis for decades.
+@unit ch3 | Unit 3 - Biopsychology
+@deck ch3-genetics | Genetics and Evolution | Name the term. | kind=term
+Theory of evolution by natural selection | natural selection; evolution | Organisms better suited to their environment survive and reproduce more.
+Deoxyribonucleic acid | dna | Helix-shaped molecule made of nucleotide base pairs.
+Chromosome | chromosomes | Long strand of genetic information; humans have 23 pairs.
+Gene | genes | Stretch of DNA that controls or partly controls a physical trait. | 3.4
+Allele | alleles | One specific version of a gene.
+Dominant allele | | Version of a gene whose trait shows even if only one copy is present. | 3.5
+Recessive allele | | Version of a gene whose trait shows only with two matching copies. | 3.5
+Homozygous | | Having two identical versions of a gene.
+Heterozygous | | Having two different versions of a gene.
+Genotype | | A person's genetic makeup. | 3.4
+Phenotype | | A person's inherited physical characteristics that can be seen. | 3.4
+Polygenic | | A trait shaped by many genes working together.
+Mutation | mutations | Sudden, permanent change in a gene. | 3.2
+Identical twins | monozygotic twins | Twins from one egg and one sperm, sharing the same genes.
+Fraternal twins | dizygotic twins | Twins from two eggs and two sperm, as alike as ordinary siblings.
+Range of reaction | | Genes set limits; environment decides where within them you land.
+Genetic environmental correlation | gene-environment correlation | Genes shape the environment, and environment shapes how genes act.
+Epigenetics | | Study of how environment changes which genes get switched on.
+@deck ch3-neurons | Neurons and Signaling | Name the term. | fig=3.8 | kind=term
+Nervous system | | Billions of neurons controlling thoughts, responses and movement.
+Neuron | neurons | Nervous system cell that processes and sends information.
+Glial cell | glia; glial cells | Support cell that insulates and nourishes neurons.
+Semipermeable membrane | | Cell membrane letting small or uncharged molecules through but stopping others.
+Soma | cell body | The cell body of a neuron.
+Dendrite | dendrites | Branch-like extension that receives signals from other neurons.
+Axon | | Long extension carrying the signal away from the cell body.
+Myelin sheath | myelin | Fatty insulation wrapped around an axon.
+Nodes of Ranvier | node of ranvier | Gaps in the fatty insulation along an axon.
+Terminal button | terminal buttons; axon terminal | Axon ending that holds the vesicles of chemical messengers. | 3.9
+Synaptic vesicle | synaptic vesicles | Storage sac for neurotransmitters. | 3.9
+Synaptic cleft | synapse | Tiny gap between two neurons where they communicate. | 3.9
+Neurotransmitter | neurotransmitters | Chemical messenger of the nervous system.
+Receptor | receptors | Protein on a cell surface where chemical messengers attach. | 3.9
+Membrane potential | | Difference in electrical charge across a neuron's membrane.
+Resting potential | | Neuron membrane's ready state between signals. | 3.10
+Threshold of excitation | threshold | Charge level that makes a neuron fire.
+Action potential | | Electrical signal that travels down the axon. | 3.11
+All-or-none | all or none | A neuron either fires fully or not at all.
+Reuptake | | Neurotransmitter is pumped back into the neuron that released it. | 3.12
+Agonist | agonists | Drug that mimics or strengthens a neurotransmitter's effect.
+Antagonist | antagonists | Drug that blocks a neurotransmitter's normal activity.
+Biological perspective | | View linking disorders like depression to neurotransmitter imbalances.
+Psychotropic medication | psychotropic drug | Drug that treats psychiatric symptoms by restoring chemical balance.
+@deck ch3-divisions | Divisions of the Nervous System | Name the term. | fig=3.13 | kind=term
+Central nervous system | cns | The brain and spinal cord.
+Peripheral nervous system | pns | Nerves linking the brain and spinal cord to muscles, organs and senses.
+Somatic nervous system | | Relays sensory and voluntary motor information to and from the CNS.
+Autonomic nervous system | | Controls internal organs and glands automatically.
+Sympathetic nervous system | sympathetic | Branch that gears the body up during stress. | 3.14
+Parasympathetic nervous system | parasympathetic | Branch that runs routine rest-and-digest functions. | 3.14
+Fight or flight response | fight-or-flight response; fight or flight | Stress reaction that frees energy and sharpens senses to face or escape a threat.
+Homeostasis | | Keeping body conditions like temperature at a stable, ideal level.
+Neuroplasticity | plasticity | Nervous system's ability to change and rewire.
+@deck ch3-brain | Brain Regions | Name the structure. | fig=3.17 | kind=ident
+Cerebral cortex | cortex | Wrinkled outer surface of the brain, home of higher thinking. | 3.15 | Cortex means bark: the brain's outer layer. | surface
+Gyrus | gyri | Bump or ridge on the brain's surface. | 3.15 | Gyrus sounds like "gyre," a curve that rises up. | surface
+Sulcus | sulci | Groove or dip between ridges on the brain's surface. | 3.15 | Sulcus means furrow: a valley, not a hill. | surface
+Longitudinal fissure | | Deep groove splitting the brain into left and right halves. | 3.16 | Runs the long way, front to back, down the middle. | surface
+Hemisphere | hemispheres | Left or right half of the brain. | 3.16 | Hemi- means half. | surface
+Corpus callosum | | Thick band of fibers joining the two brain halves. | 3.16 | Corpus means body: the bridge body between halves. | surface
+Forebrain | | Largest brain division, holding the cortex, thalamus and limbic system. | 3.17 | Fore- means front: the biggest, most forward division. | division
+Midbrain | | Brain division between the front and back divisions; holds the reticular formation. | 3.17 | Mid- means middle: it sits between the other two. | division
+Hindbrain | | Division made of the medulla, pons and cerebellum. | 3.25 | Hind- means back: it sits low at the back of the brain. | division
+Frontal lobe | | Lobe for reasoning, motor control, emotion and language. | 3.18 | Front of the head, behind the forehead. | lobe
+Parietal lobe | | Lobe that processes touch and other body sensations. | 3.18 | Parietal means wall: it forms the top side walls of the skull. | lobe
+Temporal lobe | | Lobe for hearing, memory and some language, near the ears. | 3.18 | Temples are at the side of your head, just above the ears. | lobe
+Occipital lobe | | Lobe at the back of the brain that processes vision. | 3.18 | Occiput is the back of the skull; vision is in the back. | lobe
+Prefrontal cortex | | Front area of the frontal lobe for higher-level thinking. | 3.19 | Pre- means before: the very front of the front lobe. | cortex
+Motor cortex | | Strip that plans and coordinates movement. | 3.20 | Motor means movement. | cortex
+Somatosensory cortex | | Strip that processes touch, temperature and pain from the body. | 3.20 | Soma means body; sensory means feeling. | cortex
+Auditory cortex | | Strip in the temporal lobe that processes sound. | 3.18 | Audi- means hear. | cortex
+Broca’s area | broca's area; brocas area; broca | Left-hemisphere region needed to produce speech. | 3.21 | Damage here leaves people understanding speech but struggling to speak. | cortex
+Wernicke’s area | wernicke's area; wernickes area; wernicke | Region needed to understand speech. | 3.21 | Damage here gives fluent speech that makes little sense. | cortex
+Thalamus | | Relay station that routes most senses to the cortex. | 3.22 | Think of a switchboard in the middle of the brain. | limbic
+Limbic system | | Group of structures for emotion and memory. | 3.23 | Limbus means border: it rings the brain's core. | limbic
+Hippocampus | | Temporal-lobe structure key for learning and memory. | 3.23 | Shaped like a seahorse (its Greek name). | limbic
+Amygdala | | Almond-shaped structure for emotion, especially fear. | 3.23 | Amygdala means almond. | limbic
+Hypothalamus | | Structure below the thalamus regulating drives and linking nerves to hormones. | 3.23 | Hypo- means below: it sits under the thalamus. | limbic
+Reticular formation | | Midbrain network for alertness, arousal and the sleep-wake cycle. | 3.17 | Reticular means net-like. | midbrain
+Substantia nigra | | Midbrain area making dopamine for movement control. | 3.24 | Means "black substance"; it loses cells in Parkinson's disease. | midbrain
+Ventral tegmental area | vta | Midbrain area making dopamine for mood, reward and addiction. | 3.24 | Ventral means belly side: the reward hub. | midbrain
+Pons | | Hindbrain bridge between brain and spinal cord; active in sleep. | 3.25 | Pons means bridge. | hindbrain
+Medulla | medulla oblongata | Hindbrain part running breathing, heart rate and blood pressure. | 3.25 | Lowest part of the brain, right on top of the spinal cord. | hindbrain
+Cerebellum | | Hindbrain part for balance, coordination and motor skills. | 3.25 | Means "little brain": the wrinkly ball at the back. | hindbrain
+@deck ch3-imaging | Brain Imaging and Lateralization | Name the term. | fig=3.1 | kind=term
+Lateralization | | Each brain half handles some specialized functions.
+Computerized tomography scan | ct scan; ct; cat scan | Imaging that combines many x-rays of one area. | 3.26
+Positron emission tomography scan | pet scan; pet | Injected radioactive tracer shows blood flow in brain areas. | 3.27
+Magnetic resonance imaging | mri | Magnetic fields used to picture tissue.
+Functional magnetic resonance imaging | fmri | Magnetic imaging that tracks changes in brain activity over time. | 3.28
+Electroencephalography | eeg | Scalp electrodes record the brain's electrical activity. | 3.29
+@deck ch3-endocrine | Endocrine Glands | Name the term. | fig=3.30 | kind=term
+Endocrine system | | Glands that make hormones.
+Hormone | hormones | Chemical messenger released by glands into the blood.
+Pituitary gland | pituitary | Master gland that directs other glands and controls fluid levels.
+Thyroid | thyroid gland | Gland for growth, metabolism and appetite.
+Adrenal gland | adrenal glands; adrenals | Glands on top of the kidneys that release stress hormones.
+Pancreas | | Gland whose hormones control blood sugar.
+Diabetes | | Disease caused by too little insulin.
+Gonad | gonads; ovaries; testes | Glands making sex hormones for reproduction.
+@unit ch4 | Unit 4 - States of Consciousness
+@deck ch4-rhythms | Rhythms and Sleep | Name the term. | kind=term
+Consciousness | | Awareness of stimuli inside and outside ourselves.
+Wakefulness | | State of high sensory awareness, thought and behavior.
+Sleep | | State of low physical activity and reduced sensory awareness, unlike resting while awake.
+Biological rhythm | biological rhythms | Internal cycle of bodily activity.
+Circadian rhythm | | Body cycle that repeats about every 24 hours.
+Homeostasis | | Tendency of a body system to keep an optimal balance.
+Sleep regulation | | Brain's control of switching between sleep and waking.
+Suprachiasmatic nucleus | scn | Hypothalamus area that holds the body's biological clock.
+Pineal gland | | Gland inside the brain that releases the sleep hormone.
+Melatonin | | Hormone that helps regulate the sleep-wake cycle.
+Jet lag | | Symptoms from crossing time zones and throwing off the body clock.
+Rotating shift work | shift work | Work schedule that keeps switching between early and late hours.
+Sleep debt | | Built-up shortage from not getting enough sleep night after night.
+Sleep rebound | | Sleep-deprived people fall asleep faster at their next chance.
+Evolutionary psychology | | Study of how behaviors and thinking evolved through natural selection.
+Meta-analysis | meta analysis | Study that combines results from many related studies.
+@deck ch4-stages | Sleep Stages and Dreams | Name the term. | kind=term
+Beta wave | beta waves | Low-amplitude, 13-30 Hz brain waves typical of being awake.
+Alpha wave | alpha waves | Relaxed 8-12 Hz brain waves at the very start of stage 1 sleep.
+Theta wave | theta waves | 4-7 Hz brain waves at the end of stage 1 sleep.
+Delta wave | delta waves | High-amplitude, low-frequency brain waves of deep sleep.
+Non-REM | nrem; non-rem sleep; nrem sleep | All sleep outside the periods of rapid eye movement.
+Rapid eye movement sleep | rem; rem sleep | Sleep stage with darting eyes, vivid dreams and wake-like brain waves.
+Stage 1 sleep | stage one sleep; stage 1 | Light, transitional stage as you drift off.
+Stage 2 sleep | stage two sleep; stage 2 | Deeply relaxed stage marked by spindles and K-complexes.
+Stage 3 sleep | stage three sleep; stage 3 | Deep, slow-wave sleep.
+Sleep spindle | sleep spindles | Quick burst of high-frequency waves in stage 2, possibly aiding memory.
+K-complex | k complex | Very high-amplitude stage 2 wave, sometimes triggered by outside sounds.
+Manifest content | | In Freud's view, the dream's surface storyline.
+Latent content | | In Freud's view, a dream's hidden meaning.
+Collective unconscious | | Jung's idea of a store of memories and symbols shared by all humans.
+Lucid dream | lucid dreaming | Being aware you're asleep and able to steer the night's story.
+@deck ch4-disorders | Sleep Disorders | Name the term. | kind=term
+Insomnia | | Trouble falling or staying asleep at least three nights a week for a month.
+Cognitive-behavioral therapy | cbt; cognitive behavioral therapy | Talk treatment targeting thoughts and habits, used for insomnia.
+Parasomnia | parasomnias | Sleep disorder with unwanted movements or experiences during sleep.
+Sleepwalking | somnambulism | Carrying out complex behaviors while asleep.
+REM sleep behavior disorder | rbd | The usual dream-stage paralysis fails, so sleepers act out dreams.
+Restless leg syndrome | restless legs syndrome | Uncomfortable leg sensations at bedtime, eased by moving them.
+Night terror | night terrors | Sleeper panics, screams or tries to flee while asleep.
+Sleep apnea | | Breathing repeatedly stops during sleep.
+Obstructive sleep apnea | | Breathing stops during sleep because the airway is blocked.
+Central sleep apnea | | Breathing stops during sleep because brain signals fail.
+Continuous positive airway pressure | cpap | Mask and pump that keep the breathing passage open during sleep.
+Sudden infant death syndrome | sids | A healthy baby under one year dies suddenly in sleep.
+Narcolepsy | | Can't resist falling asleep at the wrong times.
+Cataplexy | | Sudden muscle weakness or paralysis, often seen in narcolepsy.
+@deck ch4-drugs | Drugs and Altered States | Name the term. | kind=term
+Physical dependence | | Body changes that cause withdrawal when drug use stops.
+Psychological dependence | | Emotional need for a drug, often to relieve distress.
+Tolerance | | Needing more and more of a drug to get the same effect.
+Withdrawal | | Negative symptoms when someone stops using a drug.
+Depressant | depressants | Drug that slows central nervous system activity, like alcohol.
+Stimulant | stimulants | Drug that speeds up neural activity, like caffeine or cocaine.
+Methamphetamine | meth | Amphetamine that can be made from an over-the-counter cold medicine.
+Hallucinogen | hallucinogens | Drug that drastically changes perception, often with hallucinations.
+Opiate/opioid | opiate; opioid; opioids; opiates | Strong painkilling drug class including heroin and morphine.
+Codeine | | Low-potency opiate prescribed for minor pain.
+Methadone | | Synthetic, less euphoric opioid used to manage withdrawal.
+Methadone clinic | | Treatment center that eases opiate withdrawal with a synthetic substitute.
+Euphoric high | euphoria | Intense elation and pleasure from drug use.
+Hypnosis | | Deep self-focus with little attention to the outside world.
+Meditation | | Clearing the mind to reach relaxed awareness and focus.
+@unit ch5 | Unit 5 - Sensation and Perception
+@deck ch5-basics | Sensation Basics | Name the term. | kind=term
+Sensation | | A sensory receptor detecting incoming information.
+Perception | | How sensory information is interpreted and consciously experienced.
+Transduction | | Converting stimulus energy into a neural signal.
+Absolute threshold | | Smallest stimulus detected half of the time.
+Subliminal message | subliminal | Message shown below the level of conscious awareness.
+Just noticeable difference | jnd; difference threshold | Smallest change needed to tell two stimuli apart.
+Signal detection theory | | Detecting a stimulus depends partly on your current mental state.
+Sensory adaptation | | No longer noticing a stimulus that stays the same for a long time.
+Inattentional blindness | | Missing something fully visible because your attention is elsewhere.
+Bottom-up processing | bottom up processing | Building a perception from raw sensory input.
+Top-down processing | top down processing | Knowledge and expectations shape how you interpret sensations.
+Perceptual hypothesis | | Educated guess the brain makes to interpret sensations.
+Nociception | | Sensing possible harm, which may become pain.
+Thermoception | | Sensing temperature.
+Kinesthesia | | Sensing your body's movement through space.
+Proprioception | | Sensing where your body parts are positioned.
+Vestibular sense | | Sense that keeps balance and posture. | 5.24
+@deck ch5-waves | Light and Sound Waves | Name the term. | fig=5.5 | kind=term
+Amplitude | | Height of a wave.
+Peak | crest | Highest point of a wave.
+Trough | | Lowest point of a wave.
+Wavelength | | Distance from one crest to the next. | 5.6
+Frequency | | How many waves pass a point in a given time. | 5.6
+Hertz | hz | Cycles per second, the unit of frequency.
+Electromagnetic spectrum | | All the electromagnetic radiation around us. | 5.7
+Visible spectrum | | The slice of electromagnetic radiation humans can see. | 5.7
+Decibel | db; decibels | Logarithmic unit of sound loudness. | 5.9
+Pitch | | How high or low a sound's frequency is perceived.
+Timbre | | A sound's quality, from how frequency, amplitude and timing mix.
+@deck ch5-eye | The Eye and Vision | Name the structure. | fig=5.11 | kind=ident
+Cornea | | Clear covering at the front of the eye. | 5.11 | The clear window light passes through first. | front
+Pupil | | Small opening that lets light into the eye. | 5.11 | The black dot that widens in the dark. | front
+Iris | | Colored ring that sets the size of the opening. | 5.11 | Iris was the rainbow goddess: the colored part. | front
+Lens | | Curved clear structure that fine-tunes focus. | 5.11 | Like a camera's lens, it changes shape to focus. | front
+Retina | | Light-sensitive lining at the back of the eye. | 5.11 | Think "screen" at the back where the image lands. | back
+Fovea | | Small pit in the center of vision packed with cones. | 5.11 | Fovea means small pit: the spot of sharpest detail. | back
+Photoreceptor | photoreceptors | Any light-detecting cell. | 5.12 | Photo means light; receptor means receiver. | cell
+Rod | rods | Receptor cell that works well in dim light. | 5.12 | Rods are for dark (night) vision and sit in the periphery. | cell
+Cone | cones | Receptor cell for bright light and color. | 5.12 | Cones detect color and crowd the center of vision. | cell
+Blind spot | optic disc | Point with no receptors where nerve fibers leave the eye. | 5.11 | It's where the nerve exits, so nothing can be seen there. | back
+Optic nerve | | Carries visual signals from the eye to the brain. | 5.11 | The cable out of the back of the eyeball. | pathway
+Optic chiasm | optic chiasma | X-shaped crossing where the two eyes' nerves meet. | 5.13 | Chiasm comes from the Greek letter chi, which looks like X. | pathway
+@deck ch5-ear | The Ear | Name the structure. | fig=5.18 | kind=ident
+Pinna | auricle | Visible outer part of the ear. | 5.18 | The flap that sticks out and funnels sound in. | outer
+Tympanic membrane | eardrum | Membrane between the outer and middle ear. | 5.18 | Tympanum means drum. | outer
+Ossicles | ossicle | Three tiny bones of the middle ear. | 5.18 | Ossicle means little bone. | middle
+Malleus | hammer | First middle-ear bone, attached to the eardrum. | 5.18 | Malleus means hammer (think mallet). | middle
+Incus | anvil | Middle-ear bone between the other two. | 5.18 | Incus means anvil; the hammer strikes it. | middle
+Stapes | stirrup | Last middle-ear bone, pressing on the inner ear. | 5.18 | Stapes means stirrup, the smallest bone in the body. | middle
+Cochlea | | Fluid-filled, snail-shaped organ of hearing. | 5.18 | Cochlea means snail shell. | inner
+Basilar membrane | | Strip inside the snail-shaped organ that holds the sound receptors. | 5.18 | It runs the length of the coil; different spots respond to different pitches. | inner
+Hair cell | hair cells | Sound receptor cell of the inner ear. | 5.18 | Named for the tiny hairs that bend with vibration. | inner
+@deck ch5-hearing | Hearing and Hearing Loss | Name the term. | kind=term
+Temporal theory of pitch perception | temporal theory | Pitch is coded by how fast sensory neurons fire.
+Place theory of pitch perception | place theory | Different spots on the basilar membrane respond to different pitches.
+Monaural cue | monaural cues | One-eared cue for locating a sound. | 5.19
+Binaural cue | binaural cues | Two-eared cue for locating a sound. | 5.19
+Interaural level difference | | Sound is louder at the ear nearer to its source. | 5.19
+Interaural timing difference | | Sound reaches the nearer ear slightly sooner. | 5.19
+Deafness | | Partial or total inability to hear.
+Congenital deafness | | Being deaf from birth.
+Conductive hearing loss | | Eardrum or middle-ear bones fail to vibrate properly.
+Sensorineural hearing loss | | Signals fail to travel from the cochlea to the brain. | 5.20
+Ménière's disease | menieres disease; meniere's disease; menieres | Inner-ear breakdown causing hearing loss, ringing and dizziness.
+Vertigo | | A spinning sensation.
+Cochlear implant | | Device that directly stimulates the auditory nerve to restore hearing.
+@deck ch5-senses | Touch, Taste, Smell and Pain | Name the term. | kind=term
+Taste bud | taste buds | Cluster of gustatory receptor cells around a pore. | 5.21
+Umami | | Savory taste, as in monosodium glutamate.
+Olfactory receptor | olfactory receptors | Sensory cell for smell. | 5.22
+Olfactory bulb | | Structure at the tip of the frontal lobe where smell nerves begin. | 5.22
+Pheromone | pheromones | Chemical message sent by another individual.
+Meissner’s corpuscle | meissner's corpuscle; meissners corpuscle | Touch receptor for pressure and low-frequency vibration. | 5.23
+Pacinian corpuscle | pacinian | Touch receptor for brief pressure and high-frequency vibration. | 5.23
+Merkel’s disk | merkel's disk; merkels disk; merkel's disc | Touch receptor for light touch. | 5.23
+Ruffini corpuscle | ruffini | Touch receptor that detects stretch. | 5.23
+Inflammatory pain | | Pain signaling tissue damage.
+Neuropathic pain | | Pain from damaged neurons themselves.
+Congenital insensitivity to pain | congenital analgesia | Genetic disorder in which a person can't feel pain.
+@deck ch5-perception | Gestalt and Perception | Name the term. | kind=term
+Gestalt psychology | gestalt | School holding that the whole differs from the sum of its parts.
+Figure-ground relationship | figure ground | Splitting a scene into an object and its background. | 5.25
+Proximity | | Gestalt rule: items close together are grouped. | 5.26
+Similarity | | Gestalt rule: items that look alike are grouped. | 5.27
+Good continuation | continuity | Gestalt rule: we see smooth, flowing lines over jagged ones. | 5.28
+Closure | principle of closure | Gestalt rule: we fill gaps to see complete objects. | 5.29
+Pattern perception | | Ability to tell different shapes and figures apart.
+Depth perception | | Ability to perceive distance in three dimensions.
+Binocular cue | binocular cues | Distance cue that needs both eyes.
+Binocular disparity | | Each eye gets a slightly different view of the world.
+Monocular cue | monocular cues | Distance cue that needs only one eye. | 5.17
+Linear perspective | | Parallel lines seeming to meet in the distance signal depth. | 5.17
+Trichromatic theory of color perception | trichromatic theory; young-helmholtz theory | Color vision comes from three types of cones. | 5.14
+Opponent-process theory of color perception | opponent-process theory; opponent process theory | Color is coded in pairs: red-green, yellow-blue, black-white.
+Afterimage | | Visual sensation that lingers after the stimulus is gone. | 5.16
+@unit ch6 | Unit 6 - Learning
+@deck ch6-kinds | Kinds of Learning | Name the term. | kind=term
+Learning | | Change in behavior or knowledge that comes from experience.
+Reflex | reflexes | Unlearned, automatic response to a stimulus.
+Instinct | instincts | Unlearned, complex pattern of behavior, more common in animals.
+Associative learning | | Learning that links events or stimuli that occur together.
+Classical conditioning | pavlovian conditioning | Learning where a stimulus comes before and becomes linked with a response.
+Operant conditioning | instrumental conditioning | Learning where consequences after a behavior change how often it happens.
+Observational learning | modeling | Learning by watching others.
+Reinforcement | | Consequence that makes a behavior more likely.
+Punishment | | Consequence that makes a behavior less likely.
+@deck ch6-classical | Classical Conditioning | Name the term. | kind=term
+Unconditioned stimulus | ucs; us | Stimulus that naturally triggers a reflex, like food for a dog.
+Unconditioned response | ucr; ur | Natural, unlearned reaction, like drooling at food.
+Neutral stimulus | ns | Stimulus that at first triggers no response, like a bell.
+Conditioned stimulus | cs | Once-neutral stimulus that now triggers a learned response.
+Conditioned response | cr | Learned reaction to a once-neutral stimulus.
+Acquisition | | Initial phase when the link between two stimuli is formed.
+Extinction | | Learned response fades when the pairing stops.
+Spontaneous recovery | | A faded learned response suddenly returns after a rest.
+Stimulus generalization | generalization | Responding the same way to stimuli similar to the trained one.
+Stimulus discrimination | discrimination | Responding differently to similar stimuli.
+Higher-order conditioning | second-order conditioning; higher order conditioning | Using a trained stimulus to condition a new neutral one.
+@deck ch6-reinforcement | Reinforcement and Punishment | Name the term. | kind=term
+Law of effect | | Thorndike: satisfying consequences make behavior repeat; unpleasant ones discourage it.
+Radical behaviorism | | Skinner's view that even language is just stimulus-outcome links.
+Positive reinforcement | | Adding something pleasant to increase a behavior.
+Negative reinforcement | | Removing something unpleasant to increase a behavior.
+Positive punishment | | Adding something unpleasant to decrease a behavior.
+Negative punishment | | Taking away something pleasant to decrease a behavior.
+Primary reinforcer | | Reward valuable by nature, like food or water.
+Secondary reinforcer | | Reward valuable only through links to others, like money.
+Shaping | | Rewarding closer and closer steps toward a target behavior.
+@deck ch6-schedules | Schedules and Modeling | Name the term. | kind=term
+Continuous reinforcement | | Rewarding a behavior every time it happens.
+Partial reinforcement | intermittent reinforcement | Rewarding a behavior only some of the time.
+Fixed interval reinforcement schedule | fixed interval; fi | Reward comes after a set amount of time.
+Variable interval reinforcement schedule | variable interval; vi | Reward comes after unpredictable stretches of time.
+Fixed ratio reinforcement schedule | fixed ratio; fr | Reward comes after a set number of responses.
+Variable ratio reinforcement schedule | variable ratio; vr | Reward comes after an unpredictable number of responses, like a slot machine.
+Latent learning | | Knowledge that stays hidden until there's a reason to show it.
+Cognitive map | | Mental picture of the layout of a place.
+Model | | Person whose behavior serves as an example to copy.
+Vicarious reinforcement | | Seeing someone rewarded makes you more likely to copy them.
+Vicarious punishment | | Seeing someone punished makes you less likely to copy them.
+@unit ch7 | Unit 7 - Thinking and Intelligence
+@deck ch7-concepts | Concepts and Schemas | Name the term. | kind=term
+Cognition | | Thinking, including perceiving, learning, judging and remembering.
+Cognitive psychology | | Field studying every aspect of how people think.
+Concept | concepts | Category grouping objects, ideas or experiences.
+Prototype | | Best, most typical example of a category.
+Natural concept | | Category formed naturally through everyday experience.
+Artificial concept | | Category defined by a strict set of features, like a square.
+Schema | schemata; schemas | Mental cluster of related concepts.
+Role schema | | Expectations about how a person in a certain role behaves.
+Event schema | cognitive script | Set routine for a situation, like riding an elevator.
+@deck ch7-language | Language | Name the term. | kind=term
+Language | | System of words used to pass information between people.
+Lexicon | | All the words of a given language.
+Grammar | | Rules for conveying meaning with a language's words.
+Phoneme | phonemes | Basic sound unit of a language.
+Morpheme | morphemes | Smallest unit of language that carries meaning.
+Semantics | | How meaning is drawn from words and word parts.
+Syntax | | How words are arranged into sentences.
+Overgeneralization | overgeneralisation | Applying a language rule to an exception, like saying "goed."
+@deck ch7-problems | Problem Solving and Biases | Name the term. | kind=term
+Problem-solving strategy | problem solving strategy | Any planned method for working out an answer to a puzzle.
+Trial and error | | Trying solutions one after another until one works.
+Algorithm | | Step-by-step set of instructions that guarantees a solution.
+Heuristic | heuristics | Mental shortcut that saves time when tackling a problem.
+Working backwards | working backward | Starting from the end goal and planning back to the start.
+Mental set | | Sticking with an old solution even when it isn't working.
+Functional fixedness | | Seeing an object only in terms of its usual use.
+Anchoring bias | anchoring | Fixating on one detail, often the first one seen, to judge.
+Confirmation bias | | Focusing on information that supports what you already believe.
+Hindsight bias | | Thinking an event was predictable after it happened.
+Representative bias | representativeness heuristic | Judging by a stereotype without valid basis.
+Availability heuristic | | Deciding based on whatever examples come to mind most easily.
+@deck ch7-intelligence | Kinds of Intelligence | Name the term. | kind=term
+Fluid intelligence | | Seeing complex relationships and solving new problems.
+Crystallized intelligence | | Knowledge you've gained and can retrieve.
+Triarchic theory of intelligence | triarchic theory | Sternberg's three-part theory: analytical, creative and practical.
+Analytical intelligence | | Academic problem solving and computing.
+Creative intelligence | | Inventing new ideas or novel solutions.
+Practical intelligence | street smarts | Street smarts.
+Multiple Intelligences Theory | multiple intelligences | Gardner's theory that each person has at least eight kinds of smarts.
+Emotional intelligence | eq | Understanding the emotions and motives of yourself and others.
+Cultural intelligence | | Understanding and relating to people from other cultures.
+Creativity | | Ability to generate new ideas, solutions and possibilities.
+Divergent thinking | | Thinking outside the box to find many novel answers.
+Convergent thinking | | Finding the single correct, established answer.
+@deck ch7-measures | Measuring Intelligence | Name the term. | kind=term
+Intelligence quotient | iq | Score on a test designed to measure intelligence.
+Standardization | | Giving, scoring and interpreting a test the same way every time.
+Norming | | Testing a large group to set what normal scores are.
+Representative sample | | Subset that accurately mirrors the general population.
+Standard deviation | | How spread out scores are around the mean.
+Flynn effect | | Each generation scores notably higher on IQ tests than the last.
+Range of reaction | | Genes set limits, so each person responds to the environment uniquely.
+Dyslexia | | Learning disability in which the brain doesn't process letters properly.
+Dysgraphia | | Learning disability making it very hard to write legibly.
+Dyscalculia | | Learning disability making it hard to learn math.
+@unit ch8 | Unit 8 - Memory
+@deck ch8-encoding | Encoding and Storage | Name the term. | kind=term
+Memory | | Processes used to encode, store and retrieve information over time.
+Encoding | | Getting information into the memory system.
+Storage | | Creating a lasting record of information.
+Retrieval | | Pulling information out of storage back into awareness.
+Automatic processing | | Encoding details like time, place and frequency without trying.
+Effortful processing | | Encoding that takes work and attention.
+Semantic encoding | | Encoding words by their meaning.
+Visual encoding | | Encoding images.
+Acoustic encoding | | Encoding sounds, words and music.
+Self-reference effect | self reference effect | Better memory for information that relates to yourself.
+Rehearsal | maintenance rehearsal | Repeating information to keep it in mind.
+Elaborative rehearsal | | Thinking about new information's meaning and linking it to what you know.
+Levels of processing | | Information thought about more deeply is remembered better.
+Recall | | Getting information out of memory with no cues.
+Recognition | | Identifying learned information when you meet it again.
+Relearning | | Learning something again that you learned before.
+@deck ch8-systems | Memory Systems | Name the term. | kind=term
+Atkinson-Shiffrin model | atkinson shiffrin model; multi-store model | Three-stage view of memory: sensory, short-term, long-term.
+Sensory memory | | Very brief storage of sights, sounds and tastes.
+Short-term memory | stm; working memory | Holds about seven items briefly while you use them.
+Long-term memory | ltm | Continuous, lasting storage of information.
+Explicit memory | | Memories you consciously try to remember.
+Implicit memory | | Memories outside conscious awareness.
+Declarative memory | | Long-term memory of facts and personal events.
+Episodic memory | autobiographical memory | Memory of events you personally lived through.
+Semantic memory | | Memory of facts, words and concepts.
+Procedural memory | | Memory for skilled actions, like riding a bike.
+@deck ch8-brain | Memory in the Brain and Mnemonics | Name the term. | kind=term
+Engram | | Physical trace of a memory in the brain.
+Equipotentiality hypothesis | equipotentiality | Some brain areas can take over memory work for damaged ones.
+Arousal theory | | Strong emotions create strong memories.
+Flashbulb memory | | Exceptionally vivid memory of an important event.
+Construction | | Forming new memories.
+Reconstruction | | Recalling old memories that may be distorted by new information.
+Memory-enhancing strategy | memory enhancing strategy | Technique to move information into long-term storage.
+Chunking | | Grouping information into manageable bits.
+Mnemonic device | mnemonic; mnemonics | Memory aid that organizes information for encoding.
+@deck ch8-forgetting | Forgetting and Memory Errors | Name the term. | kind=term
+Forgetting | | Loss of information from long-term memory.
+Amnesia | | Loss of long-term memory from disease or trauma.
+Anterograde amnesia | | Can't form memories of events after a brain injury.
+Retrograde amnesia | | Losing memories of events before a brain injury.
+Transience | | Unused memories fading over time.
+Absentmindedness | absent-mindedness | Memory lapse because your attention was elsewhere.
+Blocking | | Can't access information you know is stored.
+Misattribution | | Confusing where information came from.
+Suggestibility | | Outside misinformation creating false memories.
+Bias | | Feelings and worldview distorting memories of the past.
+Persistence | | Unwanted, often painful memories you can't stop recalling.
+Proactive interference | | Old learning gets in the way of recalling new learning.
+Retroactive interference | | New learning gets in the way of recalling old learning.
+Misinformation effect paradigm | misinformation effect | Misremembering an event after hearing misleading details about it.
+False memory syndrome | false memory | Recalling personal memories that never happened.
+@unit ch9 | Unit 9 - Lifespan Development
+@deck ch9-basics | Development Basics | Name the term. | kind=term
+Physical development | | Domain covering growth of the body, brain, senses and motor skills.
+Cognitive development | | Domain covering learning, memory, language and reasoning.
+Psychosocial development | | Domain covering emotions, personality and relationships.
+Normative approach | | Studying development through the average ages kids hit milestones.
+Developmental milestone | developmental milestones | Typical age for reaching an event like walking.
+Continuous development | | Development as gradual, steady improvement.
+Discontinuous development | | Development happening in distinct stages at set ages.
+Nature | | Genes and biology.
+Nurture | | Environment and culture.
+Temperament | | Inborn traits shaping how one reacts to the world.
+Motor skills | | Ability to move the body and handle objects.
+Gross motor skills | | Using large muscles for big movements like running.
+Fine motor skills | | Using small muscles for precise actions like grasping.
+Newborn reflexes | newborn reflex | Inborn automatic responses all healthy babies have.
+@deck ch9-theories | Piaget, Erikson and Kohlberg | Name the term. | kind=term
+Psychosexual development | psychosexual stages | Freud: pleasure-seeking shifts across body zones in five stages.
+Psychosocial development | psychosocial stages | Erikson's eight life stages, each with a conflict to resolve.
+Schema | schemata; schemas | Mental model used to sort and interpret information.
+Assimilation | | Fitting new information into an existing mental model.
+Accommodation | | Changing a mental model to fit new information.
+Sensorimotor stage | | Piaget stage, birth to 2: learning through senses and movement.
+Object permanence | | Knowing something still exists when out of sight.
+Preoperational stage | | Piaget stage, 2 to 7: symbols and language but not logic.
+Egocentrism | | Young child's trouble taking someone else's view.
+Concrete operational stage | | Piaget stage, 7 to 11: logic about real events.
+Conservation | | Amount stays the same when only appearance changes.
+Reversibility | | Something changed can be returned to its original form.
+Formal operational stage | | Piaget stage, 11 and up: abstract and hypothetical thinking.
+Stage of moral reasoning | moral reasoning; stages of moral reasoning | Kohlberg's three levels of judging right and wrong.
+Cognitive empathy | | Taking another's perspective and feeling concern for them.
+@deck ch9-prenatal | Prenatal and Physical Growth | Name the term. | kind=term
+Conception | fertilization | Sperm fertilizes an egg.
+Zygote | | Single cell formed when sperm and egg join.
+Mitosis | | Process of cell division.
+Embryo | | Early, multi-cell stage of a developing organism.
+Placenta | | Structure that delivers food and oxygen to the developing baby.
+Critical period | sensitive period; critical (sensitive) period | Window when a specific organ or body part develops.
+Teratogen | teratogens | Agent that harms a developing embryo or fetus.
+Prenatal care | | Medical checkups for mother and fetus during pregnancy.
+Adolescence | | Period from puberty to early adulthood.
+Primary sexual characteristics | | Organs needed directly for reproduction.
+Secondary sexual characteristics | | Signs of sexual maturing not involving the sex organs.
+Adrenarche | | Maturing of the adrenal glands.
+Gonadarche | | Maturing of the sex glands.
+Menarche | | First menstrual period, around age 12 or 13.
+Spermarche | | First ejaculation.
+@deck ch9-attachment | Attachment and Parenting | Name the term. | kind=term
+Attachment | | Long-lasting emotional bond with others.
+Secure base | | Caregiver's presence that makes a toddler feel safe to explore.
+Secure attachment | | Child explores freely and is comforted when the parent returns.
+Avoidant attachment | | Child is unresponsive and doesn't care when the parent leaves.
+Resistant attachment | ambivalent attachment | Child is clingy but rejects the parent's attempts to interact.
+Disorganized attachment | | Child acts oddly around the parent, often seen with abuse.
+Authoritative parenting style | authoritative | Reasonable demands and limits, plus warmth and listening.
+Authoritarian parenting style | authoritarian | Rigid, obedience-focused parenting with little warmth.
+Permissive parenting style | permissive | Few demands and rare punishment.
+Uninvolved parenting style | uninvolved; neglectful | Indifferent parents who neither respond nor make demands.
+@deck ch9-adulthood | Adulthood, Death and Dying | Name the term. | kind=term
+Emerging adulthood | | Life stage from 18 to the mid-20s.
+Socioemotional selectivity theory | | Older adults have fewer friends, but closer ones.
+Hospice | | Comfortable, humane end-of-life care, usually outside a hospital.
+Advance directive | | Legal document listing the medical care a person wants.
+Living will | | Written legal document of desired treatments, may name a decision maker.
+Health care proxy | healthcare proxy | Document naming someone to make medical decisions for you.
+Do not resuscitate | dnr; do not resuscitate order | Order not to revive a person if breathing or heart stops.
+@unit ch10 | Unit 10 - Emotion and Motivation
+@deck ch10-motivation | Motivation Theories | Name the term. | kind=term
+Motivation | | Wants or needs that steer behavior toward a goal.
+Intrinsic motivation | | Drive from inner satisfaction, not outside rewards.
+Extrinsic motivation | | Drive from outside rewards or pressures.
+Instinct | instincts | Unlearned, species-specific behavior pattern.
+Drive theory | | Physical needs create urges that push us back to balance.
+Habit | habits | Behavior pattern we engage in regularly.
+Yerkes-Dodson law | yerkes dodson law | Simple tasks go best with high arousal, complex ones with lower.
+Hierarchy of needs | maslow's hierarchy of needs; maslows hierarchy | Maslow's ladder from basic survival up to self-actualization.
+Self-efficacy | self efficacy | Belief in your own ability to complete a task.
+@deck ch10-hunger | Hunger and Eating | Name the term. | kind=term
+Satiation | satiety | Feeling full and satisfied.
+Leptin | | Hormone that signals fullness.
+Metabolic rate | metabolism | Energy the body uses in a given time.
+Set point theory | set point | Each person has an ideal weight that resists change.
+Overweight | | Adult body mass index of 25 to 29.9.
+Obese | obesity | Adult body mass index of 30 or higher.
+Severe obesity | morbid obesity | Adult body mass index over 40.
+Bariatric surgery | | Surgery on the digestive system to limit how much food is eaten or absorbed.
+Bulimia nervosa | bulimia | Eating disorder of bingeing followed by purging.
+Anorexia nervosa | anorexia | Eating disorder of starving to keep weight far below normal.
+Binge eating disorder | | Eating disorder of distressing binges without purging.
+Distorted body image | | Seeing yourself as overweight when you are not.
+@deck ch10-sexuality | Sexuality and Gender | Name the term. | kind=term
+Sexual response cycle | | Masters and Johnson's four phases of sexual response.
+Excitement | | First phase of the sexual response cycle: arousal begins.
+Plateau | | Phase between arousal and climax.
+Orgasm | climax | Peak phase with rhythmic muscle contractions.
+Resolution | | Final phase as the body returns to an unaroused state.
+Refractory period | | Time after climax when another one isn't possible.
+Sexual orientation | | Pattern of emotional, romantic or erotic attraction to others, or to no one.
+Heterosexual | | Attraction to people of a different sex.
+Bisexual | | Attraction to the same gender and to other genders.
+Gender identity | | Inner sense of being male, female, both, neither or another gender.
+Gender dysphoria | | DSM-5 category for lasting distress when gender identity and birth sex don't match.
+Transgender hormone therapy | hormone therapy | Using hormones to make the body match one's gender.
+@deck ch10-emotion | Theories of Emotion | Name the term. | kind=term
+Emotion | emotions | Subjective state we describe as feelings.
+Components of emotion | | Physical arousal, appraisal and subjective experience.
+James-Lange theory of emotion | james-lange theory; james lange | Emotion follows from the body's arousal.
+Cannon-Bard theory of emotion | cannon-bard theory; cannon bard | Arousal and emotional experience happen at the same time.
+Schachter-Singer two-factor theory of emotion | two-factor theory; schachter-singer theory | Emotion is arousal plus a cognitive label.
+Cognitive-mediational theory | cognitive mediational theory; lazarus | Emotions depend on how we appraise a stimulus.
+Facial feedback hypothesis | | Smiling or frowning can shape the emotion you feel.
+Basolateral complex | | Amygdala part key for conditioning and emotional memory.
+Central nucleus | | Amygdala part for attention that controls autonomic and hormone activity.
+Cultural display rule | display rules; cultural display rules | A society's standard for which emotions are okay to show.
+Body language | | Showing emotion through posture and movement.
+Polygraph | lie detector | Test of physical arousal used to try to catch lies.
+@unit ch11 | Unit 11 - Personality
+@deck ch11-freud | Freud's Model of the Mind | Name the term. | kind=term
+Personality | | Lasting patterns that shape how a person thinks, feels and acts.
+Temperament | | How a person reacts to the world from early childhood, like activity level.
+Traits | trait | Characteristic ways of behaving.
+Conscious | | Mental activity you can access at any time.
+Unconscious | | Mental activity you're unaware of and can't access.
+Id | | Primitive part of personality ruled by urges like hunger and sex.
+Ego | | Part of personality that balances urges with reality.
+Superego | | Part of personality that acts as a moral compass.
+Neurosis | neuroticism | Tendency to feel negative emotions.
+Defense mechanism | defense mechanisms | Unconscious behavior that reduces the self's anxiety.
+@deck ch11-defenses | Defense Mechanisms and Psychosexual Stages | Name the term. | kind=term
+Repression | | Keeping anxious thoughts and memories locked in the unconscious.
+Projection | | Blaming others for your own unacceptable urges.
+Displacement | | Redirecting urges onto a safer target, like kicking the dog.
+Rationalization | | Making excuses to justify behavior.
+Reaction formation | | Acting the opposite of an unacceptable urge.
+Regression | | Returning to a more childish way of acting when anxious.
+Sublimation | | Channeling unacceptable urges into acceptable activities.
+Psychosexual stages of development | psychosexual stages | Freud's sequence in which pleasure centers on different body zones.
+Oral stage | | Infant stage where pleasure centers on the mouth.
+Anal stage | | Stage where pleasure centers on bowel and bladder control.
+Phallic stage | | Stage where focus shifts to the genitals.
+Latency period | latency stage | Stage when sexual feelings lie dormant.
+Genital stage | | Final stage focused on mature sexual interests.
+@deck ch11-neofreud | Neo-Freudian, Learning and Humanistic Views | Name the term. | kind=term
+Individual psychology | | Adler's school about the drive to overcome feelings of inferiority.
+Inferiority complex | | Feeling worthless and not measuring up to others.
+Analytical psychology | | Jung's school about balancing opposites and the shared unconscious.
+Collective unconscious | | Jung's store of common psychological tendencies passed down across generations.
+Archetype | archetypes | Universal pattern, like the hero, stored in the shared unconscious.
+Social-cognitive theory | social cognitive theory | Bandura's theory that thinking and learning shape personality.
+Reciprocal determinism | | Environment shapes behavior, and people shape their environment.
+Self-efficacy | self efficacy | Confidence in your own abilities.
+Locus of control | | Belief about how much control you have over your life's outcomes.
+Self-concept | self concept | Your thoughts and feelings about yourself.
+Real self | | The person you actually are.
+Ideal self | | The person you would like to be.
+Congruence | | Your real and ideal selves closely match.
+Incongruence | | A big gap between your real and ideal selves.
+@deck ch11-traits | Traits, Culture and Assessment | Name the term. | kind=term
+Heritability | | Share of differences among people that comes from genetics.
+Five Factor Model | big five; ocean; five-factor model | Openness, conscientiousness, extroversion, agreeableness and neuroticism.
+Culture | | All the beliefs, customs, art and traditions of a society.
+Selective migration | | People move to places that suit their personalities.
+Minnesota Multiphasic Personality Inventory | mmpi; mmpi-2 | True/false test that builds a clinical profile of a person.
+Projective test | projective tests | Responding to ambiguous stimuli reveals hidden feelings.
+Rorschach Inkblot Test | rorschach | Projective test using symmetrical ink blots.
+Thematic Apperception Test | tat | Projective test where people make up stories about ambiguous pictures.
+Rotter Incomplete Sentence Blank | risb | Projective test where people complete open-ended starters like "I wish..."
+Contemporized-Themes Concerning Blacks Test | c-tcb; ctcb | Story-picture projective test made culturally relevant for African Americans.
+TEMAS Multicultural Thematic Apperception Test | temas | Story-picture projective test made culturally relevant for Hispanic youth.
+@unit ch12 | Unit 12 - Social Psychology
+@deck ch12-attribution | Attribution and Social Roles | Name the term. | kind=term
+Social psychology | | Field studying how people affect each other, stressing the power of the situation.
+Dispositionism | | View that behavior comes from inner traits and temperament.
+Situationism | | View that behavior comes from the immediate surroundings.
+Internal factor | internal factors | Trait or temperament inside a person.
+Attribution | attributions | Our explanation for someone's behavior.
+Fundamental attribution error | | Overrating traits and underrating the situation when explaining others.
+Actor-observer bias | actor observer bias | Blaming others' traits but our own circumstances.
+Self-serving bias | self serving bias | Crediting ourselves for success and blaming the situation for failure.
+Just-world hypothesis | just world hypothesis | Belief that people get what they deserve.
+Individualistic culture | individualist culture | Culture focused on personal achievement and independence.
+Collectivist culture | collectivistic culture | Culture focused on family, friends and community ties.
+Social role | social roles | Pattern of behavior expected of someone in a given setting.
+Social norm | social norms | A group's expectations for acceptable thoughts and behavior.
+Script | scripts | Knowledge of the usual sequence of events in a setting.
+Stanford prison experiment | stanford prison study | Mock-prison study showing the power of roles, norms and scripts.
+@deck ch12-attitudes | Attitudes and Persuasion | Name the term. | kind=term
+Attitude | attitudes | Positive or negative evaluation of a person, idea or object.
+Cognitive dissonance | | Discomfort from behavior clashing with beliefs or self-image.
+Justification of effort | | Valuing goals more when we worked hard for them.
+Persuasion | | Process of changing someone's attitudes or behavior.
+Central route persuasion | central route | Convincing with logic, data and facts.
+Peripheral route persuasion | peripheral route | Convincing with cues like celebrity endorsements and good feelings.
+Foot-in-the-door technique | foot in the door | Get agreement on a small request, then ask for a bigger one.
+Confederate | | Research assistant posing as a participant.
+@deck ch12-conformity | Conformity and Groups | Name the term. | kind=term
+Conformity | | Going along with the group even when you disagree.
+Asch effect | | Group majority sways a person's judgment, even when wrong.
+Normative social influence | | Conforming to fit in and be accepted.
+Informational social influence | | Conforming because you believe the group knows better.
+Obedience | | Changing behavior to please an authority or avoid punishment.
+Groupthink | | Members go along with the perceived consensus, stifling dissent.
+Group polarization | | Group discussion pushes members' views to more extreme positions.
+Social loafing | | Slacking off in a group when individual work isn't tracked.
+@deck ch12-prejudice | Prejudice | Name the term. | kind=term
+Prejudice | | Negative feelings toward people just because of their group.
+Stereotype | stereotypes | Beliefs about someone based only on their group.
+Discrimination | | Negative actions toward people because of their group.
+Racism | | Prejudice and discrimination based on race.
+Sexism | | Prejudice and discrimination based on sex.
+Ageism | | Prejudice and discrimination based on age.
+Homophobia | | Prejudice and discrimination based on sexual orientation.
+In-group | ingroup | Group we see ourselves as part of.
+Out-group | outgroup | Group we see as different from us.
+In-group bias | ingroup bias | Favoring our own group over others.
+Scapegoating | | Blaming another group when our group is frustrated.
+Confirmation bias | | Seeking information that fits our stereotypes and ignoring what doesn't.
+Self-fulfilling prophecy | self fulfilling prophecy | Biased expectations make the person act as expected.
+@deck ch12-aggression | Aggression, Helping and Love | Name the term. | kind=term
+Aggression | | Trying to cause harm or pain to another person.
+Hostile aggression | | Harm driven by anger, aiming to cause pain.
+Instrumental aggression | | Harm used as a means to reach a goal.
+Bullying | | Repeated mistreatment over time, often among teens.
+Cyberbullying | | Repeated online behavior meant to cause emotional harm.
+Bystander effect | | Witnesses fail to help someone in distress.
+Diffusion of responsibility | | No one helps because the duty to act is spread across the group.
+Prosocial behavior | | Voluntary actions meant to help others.
+Altruism | | Helping others even when it costs more than it gains.
+Empathy | | Feeling what another person feels.
+Reciprocity | | Give and take in relationships.
+Self-disclosure | self disclosure | Sharing personal information with someone.
+Homophily | | Forming ties with people similar to us.
+Social exchange theory | | We weigh costs and benefits in relationships, like economists.
+Triangular theory of love | | Sternberg: love built from intimacy, passion and commitment.
+Romantic love | | Intimacy and passion without commitment.
+Companionate love | | Intimacy and commitment without passion.
+Consummate love | | Intimacy, passion and commitment all together.
+@unit ch13 | Unit 13 - Industrial-Organizational Psychology
+@deck ch13-basics | I-O Psychology Basics | Name the term. | kind=term
+Industrial and organizational psychology | i-o psychology; io psychology | Field applying science to work and the workplace.
+Industrial psychology | | Branch matching people to jobs, training and appraisal.
+Organizational psychology | | Branch studying how people's interactions at work affect productivity.
+Human factors psychology | human factors; ergonomics | Branch designing tools for safe, healthy, productive work.
+Scientific management | taylorism | Analyzing workflows to boost efficiency and labor productivity.
+Hawthorne effect | | People perform better when they know they're being watched.
+Job satisfaction | | How much pleasure workers get from their job.
+Checklist | checklists | Simple tool used to cut workplace accidents.
+Sexual harassment | | Unwanted advances or comments that harm someone's job or create a hostile workplace.
+Workplace violence | | Physical attacks or threats against workers.
+@deck ch13-hiring | Hiring and Evaluation | Name the term. | kind=term
+Job analysis | | Listing the tasks that make up a particular job.
+Performance appraisal | performance evaluation | Rating how well an employee does the job.
+U.S. Equal Employment Opportunity Commission | eeoc; equal employment opportunity commission | Federal agency enforcing laws against job discrimination.
+Americans with Disabilities Act | ada | Law banning job discrimination based on disability.
+Immutable characteristic | immutable characteristics | Core trait like skin color that employers can't use to discriminate.
+Bona fide occupational qualification | bfoq | Legal job requirement that would otherwise count as discrimination.
+@deck ch13-teams | Teams and Leadership | Name the term. | kind=term
+Organizational culture | | An organization's values, norms and ways of operating.
+Theory X | | Management view that workers are lazy and must be controlled.
+Theory Y | | Management view that workers want to do good, creative work.
+Transactional leadership style | transactional leadership | Leading through supervision, rewards and punishments.
+Transformational leadership style | transformational leadership | Charismatic, inspiring leadership that seeks to change the organization.
+Work team | work teams | Group given a shared task to achieve.
+Procedural justice | | Fairness of the methods an organization uses to reach results.
+Diversity training | | Teaching employees about cultural differences to improve teamwork.
+Downsizing | layoffs | Cutting employees to make an organization more efficient.
+Telecommuting | remote work | Working from home on flexible hours.
+Work–family balance | work-family balance; work family balance | Juggling job demands with family demands.
+@unit ch14 | Unit 14 - Stress, Lifestyle, and Health
+@deck ch14-stress | Stress and Appraisal | Name the term. | kind=term
+Health psychology | | Subfield studying how the mind affects health and illness.
+Stress | | Responding to events we judge as overwhelming or threatening.
+Stressors | stressor | Events judged as threatening or demanding that start the stress process.
+Primary appraisal | | Judging how much harm or threat a situation poses.
+Secondary appraisal | | Judging what options you have to cope and how well they'll work.
+Eustress | | Good, low-to-moderate stress tied to peak performance.
+Distress | | Bad, intense stress that wears down health and performance.
+Fight-or-flight response | fight or flight response; fight or flight | Racing heart, fast breathing and sweating when facing a threat.
+General adaptation syndrome | gas | Selye's three-stage model of the body's reaction to stress.
+Alarm reaction | alarm stage | First stage of Selye's model: the immediate emergency response.
+Stage of resistance | resistance | Second stage of Selye's model: the body adapts for a while.
+Stage of exhaustion | exhaustion | Third stage of Selye's model: resources run out and illness may follow.
+Hypothalamic-pituitary-adrenal axis | hpa axis; hpa | Brain-to-gland chain that controls the stress hormone response.
+Cortisol | | Stress hormone from the adrenal glands that gives an energy boost.
+@deck ch14-illness | Stressors and Illness | Name the term. | kind=term
+Social Readjustment Rating Scale | srrs | Scale of 43 life events scored for how stressful they are.
+Daily hassles | | Everyday minor annoyances that add up to stress.
+Job strain | | Heavy workload combined with little control over it.
+Job burnout | burnout | Emotional exhaustion and cynicism about one's job.
+Psychophysiological disorders | psychophysiological disorder; psychosomatic disorders | Physical illnesses caused or worsened by stress and emotion.
+Psychoneuroimmunology | | Field studying how stress affects the immune system.
+Immune system | | Body defenses against harmful foreign substances.
+Lymphocytes | lymphocyte | White blood cells key to immune responses.
+Immunosuppression | | Weakened immune system functioning.
+Cardiovascular disorders | cardiovascular disorder | Disorders of the heart and blood circulation.
+Hypertension | high blood pressure | High blood pressure.
+Heart disease | | Conditions affecting the heart's arteries, valves or pumping.
+Asthma | | Airways become blocked, making it hard to breathe out.
+Type A | type a personality | Competitive, impatient, rushed and hostile pattern.
+Type B | type b personality | Relaxed, laid-back pattern.
+Negative affectivity | | Tendency to feel anger, guilt, fear and other distress.
+@deck ch14-coping | Coping and Happiness | Name the term. | kind=term
+Coping | | Mental or behavioral efforts to manage stress.
+Perceived control | | Belief in your ability to shape your life's outcomes.
+Social support | | Comfort, advice and help from other people.
+Biofeedback | | Electronic monitoring of body functions to learn to control them.
+Relaxation response technique | relaxation response | Stress reduction mixing relaxation and meditation.
+Happiness | | Lasting joy and contentment plus a sense that life has meaning.
+Positive affect | | Pleasurable engagement with the world: joy, enthusiasm, alertness.
+Optimism | | Tendency to expect good things.
+Flow | | Being fully absorbed in an activity.
+Positive psychology | | Study of what leads to happy, fulfilled lives.
+@unit ch15 | Unit 15 - Psychological Disorders
+@deck ch15-defining | Defining and Diagnosing | Name the term. | kind=term
+Psychopathology | | Study of psychological disorders' symptoms, causes and treatment.
+Psychological disorder | psychological disorders; mental disorder | Condition of abnormal thoughts, feelings and behaviors.
+Atypical | | Departing from the norm.
+Harmful dysfunction | | Disorder arising when an inner mechanism fails at its natural job.
+Diagnosis | | Deciding which disorder a set of symptoms represents.
+Diagnostic and Statistical Manual of Mental Disorders | dsm-5; dsm; dsm 5 | APA's authoritative guide to mental disorders and their criteria.
+International Classification of Diseases | icd; icd-11 | World Health Organization's index of physical and mental diseases.
+Comorbidity | | Two disorders occurring in the same person.
+Etiology | | The cause or causes of a disorder.
+Supernatural | | Forces beyond scientific understanding, an old explanation for disorders.
+Diathesis-stress model | diathesis stress model | A predisposition plus stress leads to a disorder.
+Hallucination | hallucinations | Perceiving something that isn't there, like hearing voices.
+@deck ch15-anxiety | Anxiety, OCD and PTSD | Name the term. | kind=term
+Anxiety disorder | anxiety disorders | Disorder of excessive, lasting fear and worry.
+Specific phobia | phobia | Intense, lasting fear of a particular object or situation.
+Social anxiety disorder | social phobia | Extreme fear of being judged by others in public.
+Safety behavior | safety behaviors | Act meant to lower social anxiety by avoiding a bad outcome.
+Panic attack | | Sudden period of extreme fear with physical symptoms.
+Panic disorder | | Unexpected panic attacks plus a month of worry about more.
+Locus coeruleus | | Brainstem area with norepinephrine, linked to panic.
+Agoraphobia | | Fear and avoidance of places hard to escape during panic.
+Generalized anxiety disorder | gad | Continuous, uncontrollable worry about many things.
+Obsessive-compulsive and related disorders | | DSM-5 group with intrusive thoughts or repetitive behaviors, like hoarding.
+Obsessive-compulsive disorder | ocd; obsessive compulsive disorder | Unwanted intrusive thoughts plus repeated rituals to relieve them.
+Body dysmorphic disorder | | Preoccupation with an imagined flaw in appearance.
+Hoarding disorder | hoarding | Persistent trouble parting with possessions.
+Orbitofrontal cortex | | Frontal-lobe area for learning and decisions, linked to OCD.
+Posttraumatic stress disorder | ptsd; post-traumatic stress disorder | Disorder of intrusive memories and other symptoms after trauma.
+Flashback | flashbacks | Reliving a traumatic event as if it were happening now.
+@deck ch15-mood | Mood Disorders | Name the term. | kind=term
+Mood disorder | mood disorders | Disorder of severe disturbances in mood and emotions.
+Depressive disorder | depressive disorders | Mood disorder group defined by depression.
+Major depressive disorder | depression; major depression | Lasting sadness or loss of pleasure, with other symptoms.
+Persistent depressive disorder | dysthymia | Long-lasting, low-grade sad mood.
+Peripartum onset | postpartum depression | Major depression during pregnancy or within four weeks after birth.
+Seasonal pattern | seasonal affective disorder | Depression only at a certain time of year.
+Rumination | | Dwelling repeatedly on one's depressed feelings.
+Hopelessness theory | | Blaming bad events on stable, global causes leads to depression.
+Suicidal ideation | | Thinking about or planning suicide.
+Suicide | | Death caused by intentional self-injury.
+Bipolar and related disorders | | Mood disorder group defined by mania.
+Bipolar disorder | | Moods swing between depression and mania.
+Mania | | State of extreme elation and agitation.
+Manic episode | | Period of euphoric mood, rapid talk and little need for sleep.
+Flight of ideas | | Abruptly jumping from topic to topic while talking.
+@deck ch15-schizophrenia | Schizophrenia and Dissociation | Name the term. | kind=term
+Schizophrenia | | Severe disorder of thought, perception, emotion and behavior.
+Delusion | delusions | Firmly held false belief despite contrary evidence.
+Paranoid delusion | | Belief that others are out to harm you.
+Grandiose delusion | | Belief that you have special powers or great importance.
+Somatic delusion | | Belief that something strange is happening inside your body.
+Disorganized thinking | | Disjointed, incoherent thought shown in speech.
+Disorganized/abnormal motor behavior | disorganized motor behavior; abnormal motor behavior | Odd, repeated or purposeless movements and childlike behavior.
+Catatonic behavior | catatonia | Greatly reduced reaction to surroundings, like rigid posturing.
+Negative symptom | negative symptoms | Loss of normal behaviors, like a flat face or no motivation.
+Prodromal symptom | prodromal symptoms | Early, mild sign of psychosis.
+Dopamine hypothesis | | Too much of one neurotransmitter or its receptors causes schizophrenia.
+Ventricle | ventricles | Fluid-filled space in the brain, often enlarged in schizophrenia.
+Dissociative disorders | dissociative disorder | Conditions where a person splits off from their core sense of self.
+Dissociative amnesia | | Can't recall important personal information after trauma.
+Dissociative fugue | fugue | Suddenly wandering from home, confused about identity.
+Dissociative identity disorder | did; multiple personality disorder | Two or more distinct personalities in one person.
+Depersonalization/derealization disorder | depersonalization disorder; derealization disorder | Feeling detached from yourself, or that the world is unreal.
+@deck ch15-childhood | Childhood and Personality Disorders | Name the term. | kind=term
+Neurodevelopmental disorder | neurodevelopmental disorders | Disorder first diagnosed in childhood involving developmental problems.
+Attention deficit/hyperactivity disorder | adhd; attention deficit hyperactivity disorder | Childhood disorder of inattention and hyperactive, impulsive behavior.
+Autism spectrum disorder | autism; asd | Problems with social communication plus repetitive behaviors or interests.
+Personality disorder | personality disorders | Rigid, pervasive personality style far from cultural norms.
+Antisocial personality disorder | | Disregard for others' rights, deceit and no remorse.
+Borderline personality disorder | bpd | Unstable relationships, self-image and mood, plus impulsivity.
+@unit ch16 | Unit 16 - Therapy and Treatment
+@deck ch16-history | Treatment Past and Present | Name the term. | kind=term
+Asylum | asylums | Institution built to house people with psychological disorders.
+Deinstitutionalization | | Closing large hospitals and treating people in their communities.
+Voluntary treatment | | Therapy a person chooses to attend.
+Involuntary treatment | | Therapy ordered by a court or other system.
+Psychotherapy | psychodynamic psychotherapy | Psychological treatment to overcome problems or grow personally.
+Biomedical therapy | | Treatment with medication or medical procedures.
+Electroconvulsive therapy | ect; shock therapy | Electric current induces seizures to relieve severe depression.
+@deck ch16-insight | Insight and Humanistic Therapies | Name the term. | kind=term
+Psychoanalysis | | Freud's therapy to uncover repressed feelings.
+Free association | | Patient says whatever comes to mind.
+Dream analysis | dream interpretation | Interpreting a patient's dreams to reveal unconscious conflicts.
+Transference | | Patient shifts feelings about others in their life onto the analyst.
+Play therapy | | Using toys to help children work through problems.
+Humanistic therapy | | Therapy helping people become more self-aware and self-accepting.
+Rogerian therapy | client-centered therapy; client centered therapy; rogerian; person-centered therapy | Carl Rogers's nondirective therapy built on acceptance.
+Nondirective therapy | non-directive therapy | Therapist gives no advice but helps the client explore feelings.
+Unconditional positive regard | | Accepting someone fully no matter what they say or do.
+@deck ch16-behavioral | Behavioral and Cognitive Therapies | Name the term. | kind=term
+Behavior therapy | behavioral therapy | Using learning principles to change unwanted behaviors.
+Counterconditioning | | Learning a new response to a stimulus that once caused a problem.
+Exposure therapy | | Facing the feared object or situation until fear fades.
+Systematic desensitization | | Stepwise exposure up a fear hierarchy while staying relaxed.
+Virtual reality exposure therapy | vr exposure therapy | Facing a simulated version of what you fear.
+Aversive conditioning | aversion therapy | Pairing an unwanted behavior with something unpleasant.
+Token economy | | Earning chips or points for good behavior, traded for privileges.
+Cognitive therapy | | Changing irrational thoughts that cause distress.
+Cognitive-behavioral therapy | cbt; cognitive behavioral therapy | Changing distorted thinking and self-defeating behaviors.
+Rational emotive therapy | ret; rebt; rational emotive behavior therapy | Ellis's form of cognitive-behavioral therapy.
+@deck ch16-modalities | Settings and Modalities | Name the term. | kind=term
+Intake | | Therapist's first meeting to gather information about the client.
+Confidentiality | | Therapist may not share what clients say, except when the law requires.
+Individual therapy | | Client and clinician meet one-on-one.
+Group therapy | | Five to ten people with the same issue meet with a clinician.
+Family therapy | | Group therapy with one or more families.
+Couples therapy | | Therapy for two partners working through difficulties.
+Structural family therapy | | Examining a family's boundaries and who makes the rules.
+Strategic family therapy | | Therapist plans short-term fixes for each member's problems.
+Comorbid disorder | comorbid disorders; co-occurring disorder | Having a substance abuse diagnosis plus another psychiatric one.
+Relapse | | Returning to drug or alcohol use after a period of improvement.
+Cultural competence | | Therapist's attention to race, culture and ethnicity in treatment.
