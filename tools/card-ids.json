@@ -1,0 +1,5083 @@
+{
+"version":"1.0.0",
+"note":"Locked card IDs. Do not edit by hand; see tools/card_ids.py.",
+"cards":{
+"ch1-areas-0":{
+"decks":[
+"ch1-areas"
+],
+"answer":"Biopsychology"
+},
+"ch1-areas-1":{
+"decks":[
+"ch1-areas"
+],
+"answer":"Biopsychosocial model"
+},
+"ch1-areas-10":{
+"decks":[
+"ch1-areas"
+],
+"answer":"Postdoctoral training program"
+},
+"ch1-areas-2":{
+"decks":[
+"ch1-areas"
+],
+"answer":"Developmental psychology"
+},
+"ch1-areas-3":{
+"decks":[
+"ch1-areas"
+],
+"answer":"Personality psychology"
+},
+"ch1-areas-4":{
+"decks":[
+"ch1-areas"
+],
+"answer":"Personality trait"
+},
+"ch1-areas-5":{
+"decks":[
+"ch1-areas"
+],
+"answer":"Forensic psychology"
+},
+"ch1-areas-6":{
+"decks":[
+"ch1-areas"
+],
+"answer":"Sport and exercise psychology"
+},
+"ch1-areas-7":{
+"decks":[
+"ch1-areas"
+],
+"answer":"PhD"
+},
+"ch1-areas-8":{
+"decks":[
+"ch1-areas"
+],
+"answer":"PsyD"
+},
+"ch1-areas-9":{
+"decks":[
+"ch1-areas"
+],
+"answer":"Dissertation"
+},
+"ch1-schools-0":{
+"decks":[
+"ch1-schools"
+],
+"answer":"Psychology"
+},
+"ch1-schools-1":{
+"decks":[
+"ch1-schools"
+],
+"answer":"Ology"
+},
+"ch1-schools-10":{
+"decks":[
+"ch1-schools"
+],
+"answer":"Cognitive psychology"
+},
+"ch1-schools-11":{
+"decks":[
+"ch1-schools"
+],
+"answer":"Clinical psychology"
+},
+"ch1-schools-12":{
+"decks":[
+"ch1-schools"
+],
+"answer":"Counseling psychology"
+},
+"ch1-schools-2":{
+"decks":[
+"ch1-schools"
+],
+"answer":"Empirical method"
+},
+"ch1-schools-3":{
+"decks":[
+"ch1-schools"
+],
+"answer":"American Psychological Association"
+},
+"ch1-schools-4":{
+"decks":[
+"ch1-schools"
+],
+"answer":"Structuralism"
+},
+"ch1-schools-5":{
+"decks":[
+"ch1-schools"
+],
+"answer":"Introspection"
+},
+"ch1-schools-6":{
+"decks":[
+"ch1-schools"
+],
+"answer":"Functionalism"
+},
+"ch1-schools-7":{
+"decks":[
+"ch1-schools"
+],
+"answer":"Psychoanalytic theory"
+},
+"ch1-schools-8":{
+"decks":[
+"ch1-schools"
+],
+"answer":"Behaviorism"
+},
+"ch1-schools-9":{
+"decks":[
+"ch1-schools"
+],
+"answer":"Humanism"
+},
+"ch10-emotion-0":{
+"decks":[
+"ch10-emotion"
+],
+"answer":"Emotion"
+},
+"ch10-emotion-1":{
+"decks":[
+"ch10-emotion"
+],
+"answer":"Components of emotion"
+},
+"ch10-emotion-10":{
+"decks":[
+"ch10-emotion"
+],
+"answer":"Body language"
+},
+"ch10-emotion-11":{
+"decks":[
+"ch10-emotion"
+],
+"answer":"Polygraph"
+},
+"ch10-emotion-2":{
+"decks":[
+"ch10-emotion"
+],
+"answer":"James-Lange theory of emotion"
+},
+"ch10-emotion-3":{
+"decks":[
+"ch10-emotion"
+],
+"answer":"Cannon-Bard theory of emotion"
+},
+"ch10-emotion-4":{
+"decks":[
+"ch10-emotion"
+],
+"answer":"Schachter-Singer two-factor theory of emotion"
+},
+"ch10-emotion-5":{
+"decks":[
+"ch10-emotion"
+],
+"answer":"Cognitive-mediational theory"
+},
+"ch10-emotion-6":{
+"decks":[
+"ch10-emotion"
+],
+"answer":"Facial feedback hypothesis"
+},
+"ch10-emotion-7":{
+"decks":[
+"ch10-emotion"
+],
+"answer":"Basolateral complex"
+},
+"ch10-emotion-8":{
+"decks":[
+"ch10-emotion"
+],
+"answer":"Central nucleus"
+},
+"ch10-emotion-9":{
+"decks":[
+"ch10-emotion"
+],
+"answer":"Cultural display rule"
+},
+"ch10-hunger-0":{
+"decks":[
+"ch10-hunger"
+],
+"answer":"Satiation"
+},
+"ch10-hunger-1":{
+"decks":[
+"ch10-hunger"
+],
+"answer":"Leptin"
+},
+"ch10-hunger-10":{
+"decks":[
+"ch10-hunger"
+],
+"answer":"Binge eating disorder"
+},
+"ch10-hunger-11":{
+"decks":[
+"ch10-hunger"
+],
+"answer":"Distorted body image"
+},
+"ch10-hunger-2":{
+"decks":[
+"ch10-hunger"
+],
+"answer":"Metabolic rate"
+},
+"ch10-hunger-3":{
+"decks":[
+"ch10-hunger"
+],
+"answer":"Set point theory"
+},
+"ch10-hunger-4":{
+"decks":[
+"ch10-hunger"
+],
+"answer":"Overweight"
+},
+"ch10-hunger-5":{
+"decks":[
+"ch10-hunger"
+],
+"answer":"Obese"
+},
+"ch10-hunger-6":{
+"decks":[
+"ch10-hunger"
+],
+"answer":"Severe obesity"
+},
+"ch10-hunger-7":{
+"decks":[
+"ch10-hunger"
+],
+"answer":"Bariatric surgery"
+},
+"ch10-hunger-8":{
+"decks":[
+"ch10-hunger"
+],
+"answer":"Bulimia nervosa"
+},
+"ch10-hunger-9":{
+"decks":[
+"ch10-hunger"
+],
+"answer":"Anorexia nervosa"
+},
+"ch10-motivation-0":{
+"decks":[
+"ch10-motivation"
+],
+"answer":"Motivation"
+},
+"ch10-motivation-1":{
+"decks":[
+"ch10-motivation"
+],
+"answer":"Intrinsic motivation"
+},
+"ch10-motivation-2":{
+"decks":[
+"ch10-motivation"
+],
+"answer":"Extrinsic motivation"
+},
+"ch10-motivation-3":{
+"decks":[
+"ch10-motivation"
+],
+"answer":"Instinct"
+},
+"ch10-motivation-4":{
+"decks":[
+"ch10-motivation"
+],
+"answer":"Drive theory"
+},
+"ch10-motivation-5":{
+"decks":[
+"ch10-motivation"
+],
+"answer":"Habit"
+},
+"ch10-motivation-6":{
+"decks":[
+"ch10-motivation"
+],
+"answer":"Yerkes-Dodson law"
+},
+"ch10-motivation-7":{
+"decks":[
+"ch10-motivation"
+],
+"answer":"Hierarchy of needs"
+},
+"ch10-motivation-8":{
+"decks":[
+"ch10-motivation"
+],
+"answer":"Self-efficacy"
+},
+"ch10-sexuality-0":{
+"decks":[
+"ch10-sexuality"
+],
+"answer":"Sexual response cycle"
+},
+"ch10-sexuality-1":{
+"decks":[
+"ch10-sexuality"
+],
+"answer":"Excitement"
+},
+"ch10-sexuality-10":{
+"decks":[
+"ch10-sexuality"
+],
+"answer":"Gender dysphoria"
+},
+"ch10-sexuality-11":{
+"decks":[
+"ch10-sexuality"
+],
+"answer":"Transgender hormone therapy"
+},
+"ch10-sexuality-2":{
+"decks":[
+"ch10-sexuality"
+],
+"answer":"Plateau"
+},
+"ch10-sexuality-3":{
+"decks":[
+"ch10-sexuality"
+],
+"answer":"Orgasm"
+},
+"ch10-sexuality-4":{
+"decks":[
+"ch10-sexuality"
+],
+"answer":"Resolution"
+},
+"ch10-sexuality-5":{
+"decks":[
+"ch10-sexuality"
+],
+"answer":"Refractory period"
+},
+"ch10-sexuality-6":{
+"decks":[
+"ch10-sexuality"
+],
+"answer":"Sexual orientation"
+},
+"ch10-sexuality-7":{
+"decks":[
+"ch10-sexuality"
+],
+"answer":"Heterosexual"
+},
+"ch10-sexuality-8":{
+"decks":[
+"ch10-sexuality"
+],
+"answer":"Bisexual"
+},
+"ch10-sexuality-9":{
+"decks":[
+"ch10-sexuality"
+],
+"answer":"Gender identity"
+},
+"ch11-defenses-0":{
+"decks":[
+"ch11-defenses"
+],
+"answer":"Repression"
+},
+"ch11-defenses-1":{
+"decks":[
+"ch11-defenses"
+],
+"answer":"Projection"
+},
+"ch11-defenses-10":{
+"decks":[
+"ch11-defenses"
+],
+"answer":"Phallic stage"
+},
+"ch11-defenses-11":{
+"decks":[
+"ch11-defenses"
+],
+"answer":"Latency period"
+},
+"ch11-defenses-12":{
+"decks":[
+"ch11-defenses"
+],
+"answer":"Genital stage"
+},
+"ch11-defenses-2":{
+"decks":[
+"ch11-defenses"
+],
+"answer":"Displacement"
+},
+"ch11-defenses-3":{
+"decks":[
+"ch11-defenses"
+],
+"answer":"Rationalization"
+},
+"ch11-defenses-4":{
+"decks":[
+"ch11-defenses"
+],
+"answer":"Reaction formation"
+},
+"ch11-defenses-5":{
+"decks":[
+"ch11-defenses"
+],
+"answer":"Regression"
+},
+"ch11-defenses-6":{
+"decks":[
+"ch11-defenses"
+],
+"answer":"Sublimation"
+},
+"ch11-defenses-7":{
+"decks":[
+"ch11-defenses"
+],
+"answer":"Psychosexual stages of development"
+},
+"ch11-defenses-8":{
+"decks":[
+"ch11-defenses"
+],
+"answer":"Oral stage"
+},
+"ch11-defenses-9":{
+"decks":[
+"ch11-defenses"
+],
+"answer":"Anal stage"
+},
+"ch11-freud-0":{
+"decks":[
+"ch11-freud"
+],
+"answer":"Personality"
+},
+"ch11-freud-1":{
+"decks":[
+"ch11-freud"
+],
+"answer":"Temperament"
+},
+"ch11-freud-2":{
+"decks":[
+"ch11-freud"
+],
+"answer":"Traits"
+},
+"ch11-freud-3":{
+"decks":[
+"ch11-freud"
+],
+"answer":"Conscious"
+},
+"ch11-freud-4":{
+"decks":[
+"ch11-freud"
+],
+"answer":"Unconscious"
+},
+"ch11-freud-5":{
+"decks":[
+"ch11-freud"
+],
+"answer":"Id"
+},
+"ch11-freud-6":{
+"decks":[
+"ch11-freud"
+],
+"answer":"Ego"
+},
+"ch11-freud-7":{
+"decks":[
+"ch11-freud"
+],
+"answer":"Superego"
+},
+"ch11-freud-8":{
+"decks":[
+"ch11-freud"
+],
+"answer":"Neurosis"
+},
+"ch11-freud-9":{
+"decks":[
+"ch11-freud"
+],
+"answer":"Defense mechanism"
+},
+"ch11-neofreud-0":{
+"decks":[
+"ch11-neofreud"
+],
+"answer":"Individual psychology"
+},
+"ch11-neofreud-1":{
+"decks":[
+"ch11-neofreud"
+],
+"answer":"Inferiority complex"
+},
+"ch11-neofreud-10":{
+"decks":[
+"ch11-neofreud"
+],
+"answer":"Real self"
+},
+"ch11-neofreud-11":{
+"decks":[
+"ch11-neofreud"
+],
+"answer":"Ideal self"
+},
+"ch11-neofreud-12":{
+"decks":[
+"ch11-neofreud"
+],
+"answer":"Congruence"
+},
+"ch11-neofreud-13":{
+"decks":[
+"ch11-neofreud"
+],
+"answer":"Incongruence"
+},
+"ch11-neofreud-2":{
+"decks":[
+"ch11-neofreud"
+],
+"answer":"Analytical psychology"
+},
+"ch11-neofreud-3":{
+"decks":[
+"ch11-neofreud"
+],
+"answer":"Collective unconscious"
+},
+"ch11-neofreud-4":{
+"decks":[
+"ch11-neofreud"
+],
+"answer":"Archetype"
+},
+"ch11-neofreud-5":{
+"decks":[
+"ch11-neofreud"
+],
+"answer":"Social-cognitive theory"
+},
+"ch11-neofreud-6":{
+"decks":[
+"ch11-neofreud"
+],
+"answer":"Reciprocal determinism"
+},
+"ch11-neofreud-7":{
+"decks":[
+"ch11-neofreud"
+],
+"answer":"Self-efficacy"
+},
+"ch11-neofreud-8":{
+"decks":[
+"ch11-neofreud"
+],
+"answer":"Locus of control"
+},
+"ch11-neofreud-9":{
+"decks":[
+"ch11-neofreud"
+],
+"answer":"Self-concept"
+},
+"ch11-traits-0":{
+"decks":[
+"ch11-traits"
+],
+"answer":"Heritability"
+},
+"ch11-traits-1":{
+"decks":[
+"ch11-traits"
+],
+"answer":"Five Factor Model"
+},
+"ch11-traits-10":{
+"decks":[
+"ch11-traits"
+],
+"answer":"TEMAS Multicultural Thematic Apperception Test"
+},
+"ch11-traits-2":{
+"decks":[
+"ch11-traits"
+],
+"answer":"Culture"
+},
+"ch11-traits-3":{
+"decks":[
+"ch11-traits"
+],
+"answer":"Selective migration"
+},
+"ch11-traits-4":{
+"decks":[
+"ch11-traits"
+],
+"answer":"Minnesota Multiphasic Personality Inventory"
+},
+"ch11-traits-5":{
+"decks":[
+"ch11-traits"
+],
+"answer":"Projective test"
+},
+"ch11-traits-6":{
+"decks":[
+"ch11-traits"
+],
+"answer":"Rorschach Inkblot Test"
+},
+"ch11-traits-7":{
+"decks":[
+"ch11-traits"
+],
+"answer":"Thematic Apperception Test"
+},
+"ch11-traits-8":{
+"decks":[
+"ch11-traits"
+],
+"answer":"Rotter Incomplete Sentence Blank"
+},
+"ch11-traits-9":{
+"decks":[
+"ch11-traits"
+],
+"answer":"Contemporized-Themes Concerning Blacks Test"
+},
+"ch12-aggression-0":{
+"decks":[
+"ch12-aggression"
+],
+"answer":"Aggression"
+},
+"ch12-aggression-1":{
+"decks":[
+"ch12-aggression"
+],
+"answer":"Hostile aggression"
+},
+"ch12-aggression-10":{
+"decks":[
+"ch12-aggression"
+],
+"answer":"Reciprocity"
+},
+"ch12-aggression-11":{
+"decks":[
+"ch12-aggression"
+],
+"answer":"Self-disclosure"
+},
+"ch12-aggression-12":{
+"decks":[
+"ch12-aggression"
+],
+"answer":"Homophily"
+},
+"ch12-aggression-13":{
+"decks":[
+"ch12-aggression"
+],
+"answer":"Social exchange theory"
+},
+"ch12-aggression-14":{
+"decks":[
+"ch12-aggression"
+],
+"answer":"Triangular theory of love"
+},
+"ch12-aggression-15":{
+"decks":[
+"ch12-aggression"
+],
+"answer":"Romantic love"
+},
+"ch12-aggression-16":{
+"decks":[
+"ch12-aggression"
+],
+"answer":"Companionate love"
+},
+"ch12-aggression-17":{
+"decks":[
+"ch12-aggression"
+],
+"answer":"Consummate love"
+},
+"ch12-aggression-2":{
+"decks":[
+"ch12-aggression"
+],
+"answer":"Instrumental aggression"
+},
+"ch12-aggression-3":{
+"decks":[
+"ch12-aggression"
+],
+"answer":"Bullying"
+},
+"ch12-aggression-4":{
+"decks":[
+"ch12-aggression"
+],
+"answer":"Cyberbullying"
+},
+"ch12-aggression-5":{
+"decks":[
+"ch12-aggression"
+],
+"answer":"Bystander effect"
+},
+"ch12-aggression-6":{
+"decks":[
+"ch12-aggression"
+],
+"answer":"Diffusion of responsibility"
+},
+"ch12-aggression-7":{
+"decks":[
+"ch12-aggression"
+],
+"answer":"Prosocial behavior"
+},
+"ch12-aggression-8":{
+"decks":[
+"ch12-aggression"
+],
+"answer":"Altruism"
+},
+"ch12-aggression-9":{
+"decks":[
+"ch12-aggression"
+],
+"answer":"Empathy"
+},
+"ch12-attitudes-0":{
+"decks":[
+"ch12-attitudes"
+],
+"answer":"Attitude"
+},
+"ch12-attitudes-1":{
+"decks":[
+"ch12-attitudes"
+],
+"answer":"Cognitive dissonance"
+},
+"ch12-attitudes-2":{
+"decks":[
+"ch12-attitudes"
+],
+"answer":"Justification of effort"
+},
+"ch12-attitudes-3":{
+"decks":[
+"ch12-attitudes"
+],
+"answer":"Persuasion"
+},
+"ch12-attitudes-4":{
+"decks":[
+"ch12-attitudes"
+],
+"answer":"Central route persuasion"
+},
+"ch12-attitudes-5":{
+"decks":[
+"ch12-attitudes"
+],
+"answer":"Peripheral route persuasion"
+},
+"ch12-attitudes-6":{
+"decks":[
+"ch12-attitudes"
+],
+"answer":"Foot-in-the-door technique"
+},
+"ch12-attitudes-7":{
+"decks":[
+"ch12-attitudes"
+],
+"answer":"Confederate"
+},
+"ch12-attribution-0":{
+"decks":[
+"ch12-attribution"
+],
+"answer":"Social psychology"
+},
+"ch12-attribution-1":{
+"decks":[
+"ch12-attribution"
+],
+"answer":"Dispositionism"
+},
+"ch12-attribution-10":{
+"decks":[
+"ch12-attribution"
+],
+"answer":"Collectivist culture"
+},
+"ch12-attribution-11":{
+"decks":[
+"ch12-attribution"
+],
+"answer":"Social role"
+},
+"ch12-attribution-12":{
+"decks":[
+"ch12-attribution"
+],
+"answer":"Social norm"
+},
+"ch12-attribution-13":{
+"decks":[
+"ch12-attribution"
+],
+"answer":"Script"
+},
+"ch12-attribution-14":{
+"decks":[
+"ch12-attribution"
+],
+"answer":"Stanford prison experiment"
+},
+"ch12-attribution-2":{
+"decks":[
+"ch12-attribution"
+],
+"answer":"Situationism"
+},
+"ch12-attribution-3":{
+"decks":[
+"ch12-attribution"
+],
+"answer":"Internal factor"
+},
+"ch12-attribution-4":{
+"decks":[
+"ch12-attribution"
+],
+"answer":"Attribution"
+},
+"ch12-attribution-5":{
+"decks":[
+"ch12-attribution"
+],
+"answer":"Fundamental attribution error"
+},
+"ch12-attribution-6":{
+"decks":[
+"ch12-attribution"
+],
+"answer":"Actor-observer bias"
+},
+"ch12-attribution-7":{
+"decks":[
+"ch12-attribution"
+],
+"answer":"Self-serving bias"
+},
+"ch12-attribution-8":{
+"decks":[
+"ch12-attribution"
+],
+"answer":"Just-world hypothesis"
+},
+"ch12-attribution-9":{
+"decks":[
+"ch12-attribution"
+],
+"answer":"Individualistic culture"
+},
+"ch12-conformity-0":{
+"decks":[
+"ch12-conformity"
+],
+"answer":"Conformity"
+},
+"ch12-conformity-1":{
+"decks":[
+"ch12-conformity"
+],
+"answer":"Asch effect"
+},
+"ch12-conformity-2":{
+"decks":[
+"ch12-conformity"
+],
+"answer":"Normative social influence"
+},
+"ch12-conformity-3":{
+"decks":[
+"ch12-conformity"
+],
+"answer":"Informational social influence"
+},
+"ch12-conformity-4":{
+"decks":[
+"ch12-conformity"
+],
+"answer":"Obedience"
+},
+"ch12-conformity-5":{
+"decks":[
+"ch12-conformity"
+],
+"answer":"Groupthink"
+},
+"ch12-conformity-6":{
+"decks":[
+"ch12-conformity"
+],
+"answer":"Group polarization"
+},
+"ch12-conformity-7":{
+"decks":[
+"ch12-conformity"
+],
+"answer":"Social loafing"
+},
+"ch12-prejudice-0":{
+"decks":[
+"ch12-prejudice"
+],
+"answer":"Prejudice"
+},
+"ch12-prejudice-1":{
+"decks":[
+"ch12-prejudice"
+],
+"answer":"Stereotype"
+},
+"ch12-prejudice-10":{
+"decks":[
+"ch12-prejudice"
+],
+"answer":"Scapegoating"
+},
+"ch12-prejudice-11":{
+"decks":[
+"ch12-prejudice"
+],
+"answer":"Confirmation bias"
+},
+"ch12-prejudice-12":{
+"decks":[
+"ch12-prejudice"
+],
+"answer":"Self-fulfilling prophecy"
+},
+"ch12-prejudice-2":{
+"decks":[
+"ch12-prejudice"
+],
+"answer":"Discrimination"
+},
+"ch12-prejudice-3":{
+"decks":[
+"ch12-prejudice"
+],
+"answer":"Racism"
+},
+"ch12-prejudice-4":{
+"decks":[
+"ch12-prejudice"
+],
+"answer":"Sexism"
+},
+"ch12-prejudice-5":{
+"decks":[
+"ch12-prejudice"
+],
+"answer":"Ageism"
+},
+"ch12-prejudice-6":{
+"decks":[
+"ch12-prejudice"
+],
+"answer":"Homophobia"
+},
+"ch12-prejudice-7":{
+"decks":[
+"ch12-prejudice"
+],
+"answer":"In-group"
+},
+"ch12-prejudice-8":{
+"decks":[
+"ch12-prejudice"
+],
+"answer":"Out-group"
+},
+"ch12-prejudice-9":{
+"decks":[
+"ch12-prejudice"
+],
+"answer":"In-group bias"
+},
+"ch13-basics-0":{
+"decks":[
+"ch13-basics"
+],
+"answer":"Industrial and organizational psychology"
+},
+"ch13-basics-1":{
+"decks":[
+"ch13-basics"
+],
+"answer":"Industrial psychology"
+},
+"ch13-basics-2":{
+"decks":[
+"ch13-basics"
+],
+"answer":"Organizational psychology"
+},
+"ch13-basics-3":{
+"decks":[
+"ch13-basics"
+],
+"answer":"Human factors psychology"
+},
+"ch13-basics-4":{
+"decks":[
+"ch13-basics"
+],
+"answer":"Scientific management"
+},
+"ch13-basics-5":{
+"decks":[
+"ch13-basics"
+],
+"answer":"Hawthorne effect"
+},
+"ch13-basics-6":{
+"decks":[
+"ch13-basics"
+],
+"answer":"Job satisfaction"
+},
+"ch13-basics-7":{
+"decks":[
+"ch13-basics"
+],
+"answer":"Checklist"
+},
+"ch13-basics-8":{
+"decks":[
+"ch13-basics"
+],
+"answer":"Sexual harassment"
+},
+"ch13-basics-9":{
+"decks":[
+"ch13-basics"
+],
+"answer":"Workplace violence"
+},
+"ch13-hiring-0":{
+"decks":[
+"ch13-hiring"
+],
+"answer":"Job analysis"
+},
+"ch13-hiring-1":{
+"decks":[
+"ch13-hiring"
+],
+"answer":"Performance appraisal"
+},
+"ch13-hiring-2":{
+"decks":[
+"ch13-hiring"
+],
+"answer":"U.S. Equal Employment Opportunity Commission"
+},
+"ch13-hiring-3":{
+"decks":[
+"ch13-hiring"
+],
+"answer":"Americans with Disabilities Act"
+},
+"ch13-hiring-4":{
+"decks":[
+"ch13-hiring"
+],
+"answer":"Immutable characteristic"
+},
+"ch13-hiring-5":{
+"decks":[
+"ch13-hiring"
+],
+"answer":"Bona fide occupational qualification"
+},
+"ch13-teams-0":{
+"decks":[
+"ch13-teams"
+],
+"answer":"Organizational culture"
+},
+"ch13-teams-1":{
+"decks":[
+"ch13-teams"
+],
+"answer":"Theory X"
+},
+"ch13-teams-10":{
+"decks":[
+"ch13-teams"
+],
+"answer":"Work–family balance"
+},
+"ch13-teams-2":{
+"decks":[
+"ch13-teams"
+],
+"answer":"Theory Y"
+},
+"ch13-teams-3":{
+"decks":[
+"ch13-teams"
+],
+"answer":"Transactional leadership style"
+},
+"ch13-teams-4":{
+"decks":[
+"ch13-teams"
+],
+"answer":"Transformational leadership style"
+},
+"ch13-teams-5":{
+"decks":[
+"ch13-teams"
+],
+"answer":"Work team"
+},
+"ch13-teams-6":{
+"decks":[
+"ch13-teams"
+],
+"answer":"Procedural justice"
+},
+"ch13-teams-7":{
+"decks":[
+"ch13-teams"
+],
+"answer":"Diversity training"
+},
+"ch13-teams-8":{
+"decks":[
+"ch13-teams"
+],
+"answer":"Downsizing"
+},
+"ch13-teams-9":{
+"decks":[
+"ch13-teams"
+],
+"answer":"Telecommuting"
+},
+"ch14-coping-0":{
+"decks":[
+"ch14-coping"
+],
+"answer":"Coping"
+},
+"ch14-coping-1":{
+"decks":[
+"ch14-coping"
+],
+"answer":"Perceived control"
+},
+"ch14-coping-2":{
+"decks":[
+"ch14-coping"
+],
+"answer":"Social support"
+},
+"ch14-coping-3":{
+"decks":[
+"ch14-coping"
+],
+"answer":"Biofeedback"
+},
+"ch14-coping-4":{
+"decks":[
+"ch14-coping"
+],
+"answer":"Relaxation response technique"
+},
+"ch14-coping-5":{
+"decks":[
+"ch14-coping"
+],
+"answer":"Happiness"
+},
+"ch14-coping-6":{
+"decks":[
+"ch14-coping"
+],
+"answer":"Positive affect"
+},
+"ch14-coping-7":{
+"decks":[
+"ch14-coping"
+],
+"answer":"Optimism"
+},
+"ch14-coping-8":{
+"decks":[
+"ch14-coping"
+],
+"answer":"Flow"
+},
+"ch14-coping-9":{
+"decks":[
+"ch14-coping"
+],
+"answer":"Positive psychology"
+},
+"ch14-illness-0":{
+"decks":[
+"ch14-illness"
+],
+"answer":"Social Readjustment Rating Scale"
+},
+"ch14-illness-1":{
+"decks":[
+"ch14-illness"
+],
+"answer":"Daily hassles"
+},
+"ch14-illness-10":{
+"decks":[
+"ch14-illness"
+],
+"answer":"Hypertension"
+},
+"ch14-illness-11":{
+"decks":[
+"ch14-illness"
+],
+"answer":"Heart disease"
+},
+"ch14-illness-12":{
+"decks":[
+"ch14-illness"
+],
+"answer":"Asthma"
+},
+"ch14-illness-13":{
+"decks":[
+"ch14-illness"
+],
+"answer":"Type A"
+},
+"ch14-illness-14":{
+"decks":[
+"ch14-illness"
+],
+"answer":"Type B"
+},
+"ch14-illness-15":{
+"decks":[
+"ch14-illness"
+],
+"answer":"Negative affectivity"
+},
+"ch14-illness-2":{
+"decks":[
+"ch14-illness"
+],
+"answer":"Job strain"
+},
+"ch14-illness-3":{
+"decks":[
+"ch14-illness"
+],
+"answer":"Job burnout"
+},
+"ch14-illness-4":{
+"decks":[
+"ch14-illness"
+],
+"answer":"Psychophysiological disorders"
+},
+"ch14-illness-5":{
+"decks":[
+"ch14-illness"
+],
+"answer":"Psychoneuroimmunology"
+},
+"ch14-illness-6":{
+"decks":[
+"ch14-illness"
+],
+"answer":"Immune system"
+},
+"ch14-illness-7":{
+"decks":[
+"ch14-illness"
+],
+"answer":"Lymphocytes"
+},
+"ch14-illness-8":{
+"decks":[
+"ch14-illness"
+],
+"answer":"Immunosuppression"
+},
+"ch14-illness-9":{
+"decks":[
+"ch14-illness"
+],
+"answer":"Cardiovascular disorders"
+},
+"ch14-stress-0":{
+"decks":[
+"ch14-stress"
+],
+"answer":"Health psychology"
+},
+"ch14-stress-1":{
+"decks":[
+"ch14-stress"
+],
+"answer":"Stress"
+},
+"ch14-stress-10":{
+"decks":[
+"ch14-stress"
+],
+"answer":"Stage of resistance"
+},
+"ch14-stress-11":{
+"decks":[
+"ch14-stress"
+],
+"answer":"Stage of exhaustion"
+},
+"ch14-stress-12":{
+"decks":[
+"ch14-stress"
+],
+"answer":"Hypothalamic-pituitary-adrenal axis"
+},
+"ch14-stress-13":{
+"decks":[
+"ch14-stress"
+],
+"answer":"Cortisol"
+},
+"ch14-stress-2":{
+"decks":[
+"ch14-stress"
+],
+"answer":"Stressors"
+},
+"ch14-stress-3":{
+"decks":[
+"ch14-stress"
+],
+"answer":"Primary appraisal"
+},
+"ch14-stress-4":{
+"decks":[
+"ch14-stress"
+],
+"answer":"Secondary appraisal"
+},
+"ch14-stress-5":{
+"decks":[
+"ch14-stress"
+],
+"answer":"Eustress"
+},
+"ch14-stress-6":{
+"decks":[
+"ch14-stress"
+],
+"answer":"Distress"
+},
+"ch14-stress-7":{
+"decks":[
+"ch14-stress"
+],
+"answer":"Fight-or-flight response"
+},
+"ch14-stress-8":{
+"decks":[
+"ch14-stress"
+],
+"answer":"General adaptation syndrome"
+},
+"ch14-stress-9":{
+"decks":[
+"ch14-stress"
+],
+"answer":"Alarm reaction"
+},
+"ch15-anxiety-0":{
+"decks":[
+"ch15-anxiety"
+],
+"answer":"Anxiety disorder"
+},
+"ch15-anxiety-1":{
+"decks":[
+"ch15-anxiety"
+],
+"answer":"Specific phobia"
+},
+"ch15-anxiety-10":{
+"decks":[
+"ch15-anxiety"
+],
+"answer":"Obsessive-compulsive disorder"
+},
+"ch15-anxiety-11":{
+"decks":[
+"ch15-anxiety"
+],
+"answer":"Body dysmorphic disorder"
+},
+"ch15-anxiety-12":{
+"decks":[
+"ch15-anxiety"
+],
+"answer":"Hoarding disorder"
+},
+"ch15-anxiety-13":{
+"decks":[
+"ch15-anxiety"
+],
+"answer":"Orbitofrontal cortex"
+},
+"ch15-anxiety-14":{
+"decks":[
+"ch15-anxiety"
+],
+"answer":"Posttraumatic stress disorder"
+},
+"ch15-anxiety-15":{
+"decks":[
+"ch15-anxiety"
+],
+"answer":"Flashback"
+},
+"ch15-anxiety-2":{
+"decks":[
+"ch15-anxiety"
+],
+"answer":"Social anxiety disorder"
+},
+"ch15-anxiety-3":{
+"decks":[
+"ch15-anxiety"
+],
+"answer":"Safety behavior"
+},
+"ch15-anxiety-4":{
+"decks":[
+"ch15-anxiety"
+],
+"answer":"Panic attack"
+},
+"ch15-anxiety-5":{
+"decks":[
+"ch15-anxiety"
+],
+"answer":"Panic disorder"
+},
+"ch15-anxiety-6":{
+"decks":[
+"ch15-anxiety"
+],
+"answer":"Locus coeruleus"
+},
+"ch15-anxiety-7":{
+"decks":[
+"ch15-anxiety"
+],
+"answer":"Agoraphobia"
+},
+"ch15-anxiety-8":{
+"decks":[
+"ch15-anxiety"
+],
+"answer":"Generalized anxiety disorder"
+},
+"ch15-anxiety-9":{
+"decks":[
+"ch15-anxiety"
+],
+"answer":"Obsessive-compulsive and related disorders"
+},
+"ch15-childhood-0":{
+"decks":[
+"ch15-childhood"
+],
+"answer":"Neurodevelopmental disorder"
+},
+"ch15-childhood-1":{
+"decks":[
+"ch15-childhood"
+],
+"answer":"Attention deficit/hyperactivity disorder"
+},
+"ch15-childhood-2":{
+"decks":[
+"ch15-childhood"
+],
+"answer":"Autism spectrum disorder"
+},
+"ch15-childhood-3":{
+"decks":[
+"ch15-childhood"
+],
+"answer":"Personality disorder"
+},
+"ch15-childhood-4":{
+"decks":[
+"ch15-childhood"
+],
+"answer":"Antisocial personality disorder"
+},
+"ch15-childhood-5":{
+"decks":[
+"ch15-childhood"
+],
+"answer":"Borderline personality disorder"
+},
+"ch15-defining-0":{
+"decks":[
+"ch15-defining"
+],
+"answer":"Psychopathology"
+},
+"ch15-defining-1":{
+"decks":[
+"ch15-defining"
+],
+"answer":"Psychological disorder"
+},
+"ch15-defining-10":{
+"decks":[
+"ch15-defining"
+],
+"answer":"Diathesis-stress model"
+},
+"ch15-defining-11":{
+"decks":[
+"ch15-defining"
+],
+"answer":"Hallucination"
+},
+"ch15-defining-2":{
+"decks":[
+"ch15-defining"
+],
+"answer":"Atypical"
+},
+"ch15-defining-3":{
+"decks":[
+"ch15-defining"
+],
+"answer":"Harmful dysfunction"
+},
+"ch15-defining-4":{
+"decks":[
+"ch15-defining"
+],
+"answer":"Diagnosis"
+},
+"ch15-defining-5":{
+"decks":[
+"ch15-defining"
+],
+"answer":"Diagnostic and Statistical Manual of Mental Disorders"
+},
+"ch15-defining-6":{
+"decks":[
+"ch15-defining"
+],
+"answer":"International Classification of Diseases"
+},
+"ch15-defining-7":{
+"decks":[
+"ch15-defining"
+],
+"answer":"Comorbidity"
+},
+"ch15-defining-8":{
+"decks":[
+"ch15-defining"
+],
+"answer":"Etiology"
+},
+"ch15-defining-9":{
+"decks":[
+"ch15-defining"
+],
+"answer":"Supernatural"
+},
+"ch15-mood-0":{
+"decks":[
+"ch15-mood"
+],
+"answer":"Mood disorder"
+},
+"ch15-mood-1":{
+"decks":[
+"ch15-mood"
+],
+"answer":"Depressive disorder"
+},
+"ch15-mood-10":{
+"decks":[
+"ch15-mood"
+],
+"answer":"Bipolar and related disorders"
+},
+"ch15-mood-11":{
+"decks":[
+"ch15-mood"
+],
+"answer":"Bipolar disorder"
+},
+"ch15-mood-12":{
+"decks":[
+"ch15-mood"
+],
+"answer":"Mania"
+},
+"ch15-mood-13":{
+"decks":[
+"ch15-mood"
+],
+"answer":"Manic episode"
+},
+"ch15-mood-14":{
+"decks":[
+"ch15-mood"
+],
+"answer":"Flight of ideas"
+},
+"ch15-mood-2":{
+"decks":[
+"ch15-mood"
+],
+"answer":"Major depressive disorder"
+},
+"ch15-mood-3":{
+"decks":[
+"ch15-mood"
+],
+"answer":"Persistent depressive disorder"
+},
+"ch15-mood-4":{
+"decks":[
+"ch15-mood"
+],
+"answer":"Peripartum onset"
+},
+"ch15-mood-5":{
+"decks":[
+"ch15-mood"
+],
+"answer":"Seasonal pattern"
+},
+"ch15-mood-6":{
+"decks":[
+"ch15-mood"
+],
+"answer":"Rumination"
+},
+"ch15-mood-7":{
+"decks":[
+"ch15-mood"
+],
+"answer":"Hopelessness theory"
+},
+"ch15-mood-8":{
+"decks":[
+"ch15-mood"
+],
+"answer":"Suicidal ideation"
+},
+"ch15-mood-9":{
+"decks":[
+"ch15-mood"
+],
+"answer":"Suicide"
+},
+"ch15-schizophrenia-0":{
+"decks":[
+"ch15-schizophrenia"
+],
+"answer":"Schizophrenia"
+},
+"ch15-schizophrenia-1":{
+"decks":[
+"ch15-schizophrenia"
+],
+"answer":"Delusion"
+},
+"ch15-schizophrenia-10":{
+"decks":[
+"ch15-schizophrenia"
+],
+"answer":"Dopamine hypothesis"
+},
+"ch15-schizophrenia-11":{
+"decks":[
+"ch15-schizophrenia"
+],
+"answer":"Ventricle"
+},
+"ch15-schizophrenia-12":{
+"decks":[
+"ch15-schizophrenia"
+],
+"answer":"Dissociative disorders"
+},
+"ch15-schizophrenia-13":{
+"decks":[
+"ch15-schizophrenia"
+],
+"answer":"Dissociative amnesia"
+},
+"ch15-schizophrenia-14":{
+"decks":[
+"ch15-schizophrenia"
+],
+"answer":"Dissociative fugue"
+},
+"ch15-schizophrenia-15":{
+"decks":[
+"ch15-schizophrenia"
+],
+"answer":"Dissociative identity disorder"
+},
+"ch15-schizophrenia-16":{
+"decks":[
+"ch15-schizophrenia"
+],
+"answer":"Depersonalization/derealization disorder"
+},
+"ch15-schizophrenia-2":{
+"decks":[
+"ch15-schizophrenia"
+],
+"answer":"Paranoid delusion"
+},
+"ch15-schizophrenia-3":{
+"decks":[
+"ch15-schizophrenia"
+],
+"answer":"Grandiose delusion"
+},
+"ch15-schizophrenia-4":{
+"decks":[
+"ch15-schizophrenia"
+],
+"answer":"Somatic delusion"
+},
+"ch15-schizophrenia-5":{
+"decks":[
+"ch15-schizophrenia"
+],
+"answer":"Disorganized thinking"
+},
+"ch15-schizophrenia-6":{
+"decks":[
+"ch15-schizophrenia"
+],
+"answer":"Disorganized/abnormal motor behavior"
+},
+"ch15-schizophrenia-7":{
+"decks":[
+"ch15-schizophrenia"
+],
+"answer":"Catatonic behavior"
+},
+"ch15-schizophrenia-8":{
+"decks":[
+"ch15-schizophrenia"
+],
+"answer":"Negative symptom"
+},
+"ch15-schizophrenia-9":{
+"decks":[
+"ch15-schizophrenia"
+],
+"answer":"Prodromal symptom"
+},
+"ch16-behavioral-0":{
+"decks":[
+"ch16-behavioral"
+],
+"answer":"Behavior therapy"
+},
+"ch16-behavioral-1":{
+"decks":[
+"ch16-behavioral"
+],
+"answer":"Counterconditioning"
+},
+"ch16-behavioral-2":{
+"decks":[
+"ch16-behavioral"
+],
+"answer":"Exposure therapy"
+},
+"ch16-behavioral-3":{
+"decks":[
+"ch16-behavioral"
+],
+"answer":"Systematic desensitization"
+},
+"ch16-behavioral-4":{
+"decks":[
+"ch16-behavioral"
+],
+"answer":"Virtual reality exposure therapy"
+},
+"ch16-behavioral-5":{
+"decks":[
+"ch16-behavioral"
+],
+"answer":"Aversive conditioning"
+},
+"ch16-behavioral-6":{
+"decks":[
+"ch16-behavioral"
+],
+"answer":"Token economy"
+},
+"ch16-behavioral-7":{
+"decks":[
+"ch16-behavioral"
+],
+"answer":"Cognitive therapy"
+},
+"ch16-behavioral-8":{
+"decks":[
+"ch16-behavioral"
+],
+"answer":"Cognitive-behavioral therapy"
+},
+"ch16-behavioral-9":{
+"decks":[
+"ch16-behavioral"
+],
+"answer":"Rational emotive therapy"
+},
+"ch16-history-0":{
+"decks":[
+"ch16-history"
+],
+"answer":"Asylum"
+},
+"ch16-history-1":{
+"decks":[
+"ch16-history"
+],
+"answer":"Deinstitutionalization"
+},
+"ch16-history-2":{
+"decks":[
+"ch16-history"
+],
+"answer":"Voluntary treatment"
+},
+"ch16-history-3":{
+"decks":[
+"ch16-history"
+],
+"answer":"Involuntary treatment"
+},
+"ch16-history-4":{
+"decks":[
+"ch16-history"
+],
+"answer":"Psychotherapy"
+},
+"ch16-history-5":{
+"decks":[
+"ch16-history"
+],
+"answer":"Biomedical therapy"
+},
+"ch16-history-6":{
+"decks":[
+"ch16-history"
+],
+"answer":"Electroconvulsive therapy"
+},
+"ch16-insight-0":{
+"decks":[
+"ch16-insight"
+],
+"answer":"Psychoanalysis"
+},
+"ch16-insight-1":{
+"decks":[
+"ch16-insight"
+],
+"answer":"Free association"
+},
+"ch16-insight-2":{
+"decks":[
+"ch16-insight"
+],
+"answer":"Dream analysis"
+},
+"ch16-insight-3":{
+"decks":[
+"ch16-insight"
+],
+"answer":"Transference"
+},
+"ch16-insight-4":{
+"decks":[
+"ch16-insight"
+],
+"answer":"Play therapy"
+},
+"ch16-insight-5":{
+"decks":[
+"ch16-insight"
+],
+"answer":"Humanistic therapy"
+},
+"ch16-insight-6":{
+"decks":[
+"ch16-insight"
+],
+"answer":"Rogerian therapy"
+},
+"ch16-insight-7":{
+"decks":[
+"ch16-insight"
+],
+"answer":"Nondirective therapy"
+},
+"ch16-insight-8":{
+"decks":[
+"ch16-insight"
+],
+"answer":"Unconditional positive regard"
+},
+"ch16-modalities-0":{
+"decks":[
+"ch16-modalities"
+],
+"answer":"Intake"
+},
+"ch16-modalities-1":{
+"decks":[
+"ch16-modalities"
+],
+"answer":"Confidentiality"
+},
+"ch16-modalities-10":{
+"decks":[
+"ch16-modalities"
+],
+"answer":"Cultural competence"
+},
+"ch16-modalities-2":{
+"decks":[
+"ch16-modalities"
+],
+"answer":"Individual therapy"
+},
+"ch16-modalities-3":{
+"decks":[
+"ch16-modalities"
+],
+"answer":"Group therapy"
+},
+"ch16-modalities-4":{
+"decks":[
+"ch16-modalities"
+],
+"answer":"Family therapy"
+},
+"ch16-modalities-5":{
+"decks":[
+"ch16-modalities"
+],
+"answer":"Couples therapy"
+},
+"ch16-modalities-6":{
+"decks":[
+"ch16-modalities"
+],
+"answer":"Structural family therapy"
+},
+"ch16-modalities-7":{
+"decks":[
+"ch16-modalities"
+],
+"answer":"Strategic family therapy"
+},
+"ch16-modalities-8":{
+"decks":[
+"ch16-modalities"
+],
+"answer":"Comorbid disorder"
+},
+"ch16-modalities-9":{
+"decks":[
+"ch16-modalities"
+],
+"answer":"Relapse"
+},
+"ch2-ethics-0":{
+"decks":[
+"ch2-ethics"
+],
+"answer":"Institutional Review Board"
+},
+"ch2-ethics-1":{
+"decks":[
+"ch2-ethics"
+],
+"answer":"Institutional Animal Care and Use Committee"
+},
+"ch2-ethics-2":{
+"decks":[
+"ch2-ethics"
+],
+"answer":"Informed consent"
+},
+"ch2-ethics-3":{
+"decks":[
+"ch2-ethics"
+],
+"answer":"Deception"
+},
+"ch2-ethics-4":{
+"decks":[
+"ch2-ethics"
+],
+"answer":"Debriefing"
+},
+"ch2-ethics-5":{
+"decks":[
+"ch2-ethics"
+],
+"answer":"Tuskegee syphilis study"
+},
+"ch2-experiments-0":{
+"decks":[
+"ch2-experiments"
+],
+"answer":"Experimental group"
+},
+"ch2-experiments-1":{
+"decks":[
+"ch2-experiments"
+],
+"answer":"Control group"
+},
+"ch2-experiments-10":{
+"decks":[
+"ch2-experiments"
+],
+"answer":"Random assignment"
+},
+"ch2-experiments-11":{
+"decks":[
+"ch2-experiments"
+],
+"answer":"Generalize"
+},
+"ch2-experiments-12":{
+"decks":[
+"ch2-experiments"
+],
+"answer":"Statistical analysis"
+},
+"ch2-experiments-13":{
+"decks":[
+"ch2-experiments"
+],
+"answer":"Reliability"
+},
+"ch2-experiments-14":{
+"decks":[
+"ch2-experiments"
+],
+"answer":"Validity"
+},
+"ch2-experiments-15":{
+"decks":[
+"ch2-experiments"
+],
+"answer":"Replicate"
+},
+"ch2-experiments-16":{
+"decks":[
+"ch2-experiments"
+],
+"answer":"Peer-reviewed journal article"
+},
+"ch2-experiments-2":{
+"decks":[
+"ch2-experiments"
+],
+"answer":"Independent variable"
+},
+"ch2-experiments-3":{
+"decks":[
+"ch2-experiments"
+],
+"answer":"Dependent variable"
+},
+"ch2-experiments-4":{
+"decks":[
+"ch2-experiments"
+],
+"answer":"Operational definition"
+},
+"ch2-experiments-5":{
+"decks":[
+"ch2-experiments"
+],
+"answer":"Experimenter bias"
+},
+"ch2-experiments-6":{
+"decks":[
+"ch2-experiments"
+],
+"answer":"Single-blind study"
+},
+"ch2-experiments-7":{
+"decks":[
+"ch2-experiments"
+],
+"answer":"Double-blind study"
+},
+"ch2-experiments-8":{
+"decks":[
+"ch2-experiments"
+],
+"answer":"Placebo effect"
+},
+"ch2-experiments-9":{
+"decks":[
+"ch2-experiments"
+],
+"answer":"Random sample"
+},
+"ch2-methods-0":{
+"decks":[
+"ch2-methods"
+],
+"answer":"Clinical or case study"
+},
+"ch2-methods-1":{
+"decks":[
+"ch2-methods"
+],
+"answer":"Naturalistic observation"
+},
+"ch2-methods-10":{
+"decks":[
+"ch2-methods"
+],
+"answer":"Positive correlation"
+},
+"ch2-methods-11":{
+"decks":[
+"ch2-methods"
+],
+"answer":"Negative correlation"
+},
+"ch2-methods-12":{
+"decks":[
+"ch2-methods"
+],
+"answer":"Correlation coefficient"
+},
+"ch2-methods-13":{
+"decks":[
+"ch2-methods"
+],
+"answer":"Illusory correlation"
+},
+"ch2-methods-14":{
+"decks":[
+"ch2-methods"
+],
+"answer":"Cause-and-effect relationship"
+},
+"ch2-methods-15":{
+"decks":[
+"ch2-methods"
+],
+"answer":"Confounding variable"
+},
+"ch2-methods-2":{
+"decks":[
+"ch2-methods"
+],
+"answer":"Observer bias"
+},
+"ch2-methods-3":{
+"decks":[
+"ch2-methods"
+],
+"answer":"Inter-rater reliability"
+},
+"ch2-methods-4":{
+"decks":[
+"ch2-methods"
+],
+"answer":"Survey"
+},
+"ch2-methods-5":{
+"decks":[
+"ch2-methods"
+],
+"answer":"Archival research"
+},
+"ch2-methods-6":{
+"decks":[
+"ch2-methods"
+],
+"answer":"Longitudinal research"
+},
+"ch2-methods-7":{
+"decks":[
+"ch2-methods"
+],
+"answer":"Cross-sectional research"
+},
+"ch2-methods-8":{
+"decks":[
+"ch2-methods"
+],
+"answer":"Attrition"
+},
+"ch2-methods-9":{
+"decks":[
+"ch2-methods"
+],
+"answer":"Correlation"
+},
+"ch2-science-0":{
+"decks":[
+"ch2-science"
+],
+"answer":"Empirical"
+},
+"ch2-science-1":{
+"decks":[
+"ch2-science"
+],
+"answer":"Fact"
+},
+"ch2-science-10":{
+"decks":[
+"ch2-science"
+],
+"answer":"Population"
+},
+"ch2-science-11":{
+"decks":[
+"ch2-science"
+],
+"answer":"Sample"
+},
+"ch2-science-2":{
+"decks":[
+"ch2-science"
+],
+"answer":"Opinion"
+},
+"ch2-science-3":{
+"decks":[
+"ch2-science"
+],
+"answer":"Theory"
+},
+"ch2-science-4":{
+"decks":[
+"ch2-science"
+],
+"answer":"Hypothesis"
+},
+"ch2-science-5":{
+"decks":[
+"ch2-science"
+],
+"answer":"Falsifiable"
+},
+"ch2-science-6":{
+"decks":[
+"ch2-science"
+],
+"answer":"Deductive reasoning"
+},
+"ch2-science-7":{
+"decks":[
+"ch2-science"
+],
+"answer":"Inductive reasoning"
+},
+"ch2-science-8":{
+"decks":[
+"ch2-science"
+],
+"answer":"Confirmation bias"
+},
+"ch2-science-9":{
+"decks":[
+"ch2-science"
+],
+"answer":"Participants"
+},
+"ch3-brain-0":{
+"decks":[
+"ch3-brain"
+],
+"answer":"Cerebral cortex"
+},
+"ch3-brain-1":{
+"decks":[
+"ch3-brain"
+],
+"answer":"Gyrus"
+},
+"ch3-brain-10":{
+"decks":[
+"ch3-brain"
+],
+"answer":"Parietal lobe"
+},
+"ch3-brain-11":{
+"decks":[
+"ch3-brain"
+],
+"answer":"Temporal lobe"
+},
+"ch3-brain-12":{
+"decks":[
+"ch3-brain"
+],
+"answer":"Occipital lobe"
+},
+"ch3-brain-13":{
+"decks":[
+"ch3-brain"
+],
+"answer":"Prefrontal cortex"
+},
+"ch3-brain-14":{
+"decks":[
+"ch3-brain"
+],
+"answer":"Motor cortex"
+},
+"ch3-brain-15":{
+"decks":[
+"ch3-brain"
+],
+"answer":"Somatosensory cortex"
+},
+"ch3-brain-16":{
+"decks":[
+"ch3-brain"
+],
+"answer":"Auditory cortex"
+},
+"ch3-brain-17":{
+"decks":[
+"ch3-brain"
+],
+"answer":"Broca’s area"
+},
+"ch3-brain-18":{
+"decks":[
+"ch3-brain"
+],
+"answer":"Wernicke’s area"
+},
+"ch3-brain-19":{
+"decks":[
+"ch3-brain"
+],
+"answer":"Thalamus"
+},
+"ch3-brain-2":{
+"decks":[
+"ch3-brain"
+],
+"answer":"Sulcus"
+},
+"ch3-brain-20":{
+"decks":[
+"ch3-brain"
+],
+"answer":"Limbic system"
+},
+"ch3-brain-21":{
+"decks":[
+"ch3-brain"
+],
+"answer":"Hippocampus"
+},
+"ch3-brain-22":{
+"decks":[
+"ch3-brain"
+],
+"answer":"Amygdala"
+},
+"ch3-brain-23":{
+"decks":[
+"ch3-brain"
+],
+"answer":"Hypothalamus"
+},
+"ch3-brain-24":{
+"decks":[
+"ch3-brain"
+],
+"answer":"Reticular formation"
+},
+"ch3-brain-25":{
+"decks":[
+"ch3-brain"
+],
+"answer":"Substantia nigra"
+},
+"ch3-brain-26":{
+"decks":[
+"ch3-brain"
+],
+"answer":"Ventral tegmental area"
+},
+"ch3-brain-27":{
+"decks":[
+"ch3-brain"
+],
+"answer":"Pons"
+},
+"ch3-brain-28":{
+"decks":[
+"ch3-brain"
+],
+"answer":"Medulla"
+},
+"ch3-brain-29":{
+"decks":[
+"ch3-brain"
+],
+"answer":"Cerebellum"
+},
+"ch3-brain-3":{
+"decks":[
+"ch3-brain"
+],
+"answer":"Longitudinal fissure"
+},
+"ch3-brain-4":{
+"decks":[
+"ch3-brain"
+],
+"answer":"Hemisphere"
+},
+"ch3-brain-5":{
+"decks":[
+"ch3-brain"
+],
+"answer":"Corpus callosum"
+},
+"ch3-brain-6":{
+"decks":[
+"ch3-brain"
+],
+"answer":"Forebrain"
+},
+"ch3-brain-7":{
+"decks":[
+"ch3-brain"
+],
+"answer":"Midbrain"
+},
+"ch3-brain-8":{
+"decks":[
+"ch3-brain"
+],
+"answer":"Hindbrain"
+},
+"ch3-brain-9":{
+"decks":[
+"ch3-brain"
+],
+"answer":"Frontal lobe"
+},
+"ch3-divisions-0":{
+"decks":[
+"ch3-divisions"
+],
+"answer":"Central nervous system"
+},
+"ch3-divisions-1":{
+"decks":[
+"ch3-divisions"
+],
+"answer":"Peripheral nervous system"
+},
+"ch3-divisions-2":{
+"decks":[
+"ch3-divisions"
+],
+"answer":"Somatic nervous system"
+},
+"ch3-divisions-3":{
+"decks":[
+"ch3-divisions"
+],
+"answer":"Autonomic nervous system"
+},
+"ch3-divisions-4":{
+"decks":[
+"ch3-divisions"
+],
+"answer":"Sympathetic nervous system"
+},
+"ch3-divisions-5":{
+"decks":[
+"ch3-divisions"
+],
+"answer":"Parasympathetic nervous system"
+},
+"ch3-divisions-6":{
+"decks":[
+"ch3-divisions"
+],
+"answer":"Fight or flight response"
+},
+"ch3-divisions-7":{
+"decks":[
+"ch3-divisions"
+],
+"answer":"Homeostasis"
+},
+"ch3-divisions-8":{
+"decks":[
+"ch3-divisions"
+],
+"answer":"Neuroplasticity"
+},
+"ch3-endocrine-0":{
+"decks":[
+"ch3-endocrine"
+],
+"answer":"Endocrine system"
+},
+"ch3-endocrine-1":{
+"decks":[
+"ch3-endocrine"
+],
+"answer":"Hormone"
+},
+"ch3-endocrine-2":{
+"decks":[
+"ch3-endocrine"
+],
+"answer":"Pituitary gland"
+},
+"ch3-endocrine-3":{
+"decks":[
+"ch3-endocrine"
+],
+"answer":"Thyroid"
+},
+"ch3-endocrine-4":{
+"decks":[
+"ch3-endocrine"
+],
+"answer":"Adrenal gland"
+},
+"ch3-endocrine-5":{
+"decks":[
+"ch3-endocrine"
+],
+"answer":"Pancreas"
+},
+"ch3-endocrine-6":{
+"decks":[
+"ch3-endocrine"
+],
+"answer":"Diabetes"
+},
+"ch3-endocrine-7":{
+"decks":[
+"ch3-endocrine"
+],
+"answer":"Gonad"
+},
+"ch3-genetics-0":{
+"decks":[
+"ch3-genetics"
+],
+"answer":"Theory of evolution by natural selection"
+},
+"ch3-genetics-1":{
+"decks":[
+"ch3-genetics"
+],
+"answer":"Deoxyribonucleic acid"
+},
+"ch3-genetics-10":{
+"decks":[
+"ch3-genetics"
+],
+"answer":"Phenotype"
+},
+"ch3-genetics-11":{
+"decks":[
+"ch3-genetics"
+],
+"answer":"Polygenic"
+},
+"ch3-genetics-12":{
+"decks":[
+"ch3-genetics"
+],
+"answer":"Mutation"
+},
+"ch3-genetics-13":{
+"decks":[
+"ch3-genetics"
+],
+"answer":"Identical twins"
+},
+"ch3-genetics-14":{
+"decks":[
+"ch3-genetics"
+],
+"answer":"Fraternal twins"
+},
+"ch3-genetics-15":{
+"decks":[
+"ch3-genetics"
+],
+"answer":"Range of reaction"
+},
+"ch3-genetics-16":{
+"decks":[
+"ch3-genetics"
+],
+"answer":"Genetic environmental correlation"
+},
+"ch3-genetics-17":{
+"decks":[
+"ch3-genetics"
+],
+"answer":"Epigenetics"
+},
+"ch3-genetics-2":{
+"decks":[
+"ch3-genetics"
+],
+"answer":"Chromosome"
+},
+"ch3-genetics-3":{
+"decks":[
+"ch3-genetics"
+],
+"answer":"Gene"
+},
+"ch3-genetics-4":{
+"decks":[
+"ch3-genetics"
+],
+"answer":"Allele"
+},
+"ch3-genetics-5":{
+"decks":[
+"ch3-genetics"
+],
+"answer":"Dominant allele"
+},
+"ch3-genetics-6":{
+"decks":[
+"ch3-genetics"
+],
+"answer":"Recessive allele"
+},
+"ch3-genetics-7":{
+"decks":[
+"ch3-genetics"
+],
+"answer":"Homozygous"
+},
+"ch3-genetics-8":{
+"decks":[
+"ch3-genetics"
+],
+"answer":"Heterozygous"
+},
+"ch3-genetics-9":{
+"decks":[
+"ch3-genetics"
+],
+"answer":"Genotype"
+},
+"ch3-imaging-0":{
+"decks":[
+"ch3-imaging"
+],
+"answer":"Lateralization"
+},
+"ch3-imaging-1":{
+"decks":[
+"ch3-imaging"
+],
+"answer":"Computerized tomography scan"
+},
+"ch3-imaging-2":{
+"decks":[
+"ch3-imaging"
+],
+"answer":"Positron emission tomography scan"
+},
+"ch3-imaging-3":{
+"decks":[
+"ch3-imaging"
+],
+"answer":"Magnetic resonance imaging"
+},
+"ch3-imaging-4":{
+"decks":[
+"ch3-imaging"
+],
+"answer":"Functional magnetic resonance imaging"
+},
+"ch3-imaging-5":{
+"decks":[
+"ch3-imaging"
+],
+"answer":"Electroencephalography"
+},
+"ch3-neurons-0":{
+"decks":[
+"ch3-neurons"
+],
+"answer":"Nervous system"
+},
+"ch3-neurons-1":{
+"decks":[
+"ch3-neurons"
+],
+"answer":"Neuron"
+},
+"ch3-neurons-10":{
+"decks":[
+"ch3-neurons"
+],
+"answer":"Synaptic vesicle"
+},
+"ch3-neurons-11":{
+"decks":[
+"ch3-neurons"
+],
+"answer":"Synaptic cleft"
+},
+"ch3-neurons-12":{
+"decks":[
+"ch3-neurons"
+],
+"answer":"Neurotransmitter"
+},
+"ch3-neurons-13":{
+"decks":[
+"ch3-neurons"
+],
+"answer":"Receptor"
+},
+"ch3-neurons-14":{
+"decks":[
+"ch3-neurons"
+],
+"answer":"Membrane potential"
+},
+"ch3-neurons-15":{
+"decks":[
+"ch3-neurons"
+],
+"answer":"Resting potential"
+},
+"ch3-neurons-16":{
+"decks":[
+"ch3-neurons"
+],
+"answer":"Threshold of excitation"
+},
+"ch3-neurons-17":{
+"decks":[
+"ch3-neurons"
+],
+"answer":"Action potential"
+},
+"ch3-neurons-18":{
+"decks":[
+"ch3-neurons"
+],
+"answer":"All-or-none"
+},
+"ch3-neurons-19":{
+"decks":[
+"ch3-neurons"
+],
+"answer":"Reuptake"
+},
+"ch3-neurons-2":{
+"decks":[
+"ch3-neurons"
+],
+"answer":"Glial cell"
+},
+"ch3-neurons-20":{
+"decks":[
+"ch3-neurons"
+],
+"answer":"Agonist"
+},
+"ch3-neurons-21":{
+"decks":[
+"ch3-neurons"
+],
+"answer":"Antagonist"
+},
+"ch3-neurons-22":{
+"decks":[
+"ch3-neurons"
+],
+"answer":"Biological perspective"
+},
+"ch3-neurons-23":{
+"decks":[
+"ch3-neurons"
+],
+"answer":"Psychotropic medication"
+},
+"ch3-neurons-3":{
+"decks":[
+"ch3-neurons"
+],
+"answer":"Semipermeable membrane"
+},
+"ch3-neurons-4":{
+"decks":[
+"ch3-neurons"
+],
+"answer":"Soma"
+},
+"ch3-neurons-5":{
+"decks":[
+"ch3-neurons"
+],
+"answer":"Dendrite"
+},
+"ch3-neurons-6":{
+"decks":[
+"ch3-neurons"
+],
+"answer":"Axon"
+},
+"ch3-neurons-7":{
+"decks":[
+"ch3-neurons"
+],
+"answer":"Myelin sheath"
+},
+"ch3-neurons-8":{
+"decks":[
+"ch3-neurons"
+],
+"answer":"Nodes of Ranvier"
+},
+"ch3-neurons-9":{
+"decks":[
+"ch3-neurons"
+],
+"answer":"Terminal button"
+},
+"ch4-disorders-0":{
+"decks":[
+"ch4-disorders"
+],
+"answer":"Insomnia"
+},
+"ch4-disorders-1":{
+"decks":[
+"ch4-disorders"
+],
+"answer":"Cognitive-behavioral therapy"
+},
+"ch4-disorders-10":{
+"decks":[
+"ch4-disorders"
+],
+"answer":"Continuous positive airway pressure"
+},
+"ch4-disorders-11":{
+"decks":[
+"ch4-disorders"
+],
+"answer":"Sudden infant death syndrome"
+},
+"ch4-disorders-12":{
+"decks":[
+"ch4-disorders"
+],
+"answer":"Narcolepsy"
+},
+"ch4-disorders-13":{
+"decks":[
+"ch4-disorders"
+],
+"answer":"Cataplexy"
+},
+"ch4-disorders-2":{
+"decks":[
+"ch4-disorders"
+],
+"answer":"Parasomnia"
+},
+"ch4-disorders-3":{
+"decks":[
+"ch4-disorders"
+],
+"answer":"Sleepwalking"
+},
+"ch4-disorders-4":{
+"decks":[
+"ch4-disorders"
+],
+"answer":"REM sleep behavior disorder"
+},
+"ch4-disorders-5":{
+"decks":[
+"ch4-disorders"
+],
+"answer":"Restless leg syndrome"
+},
+"ch4-disorders-6":{
+"decks":[
+"ch4-disorders"
+],
+"answer":"Night terror"
+},
+"ch4-disorders-7":{
+"decks":[
+"ch4-disorders"
+],
+"answer":"Sleep apnea"
+},
+"ch4-disorders-8":{
+"decks":[
+"ch4-disorders"
+],
+"answer":"Obstructive sleep apnea"
+},
+"ch4-disorders-9":{
+"decks":[
+"ch4-disorders"
+],
+"answer":"Central sleep apnea"
+},
+"ch4-drugs-0":{
+"decks":[
+"ch4-drugs"
+],
+"answer":"Physical dependence"
+},
+"ch4-drugs-1":{
+"decks":[
+"ch4-drugs"
+],
+"answer":"Psychological dependence"
+},
+"ch4-drugs-10":{
+"decks":[
+"ch4-drugs"
+],
+"answer":"Methadone"
+},
+"ch4-drugs-11":{
+"decks":[
+"ch4-drugs"
+],
+"answer":"Methadone clinic"
+},
+"ch4-drugs-12":{
+"decks":[
+"ch4-drugs"
+],
+"answer":"Euphoric high"
+},
+"ch4-drugs-13":{
+"decks":[
+"ch4-drugs"
+],
+"answer":"Hypnosis"
+},
+"ch4-drugs-14":{
+"decks":[
+"ch4-drugs"
+],
+"answer":"Meditation"
+},
+"ch4-drugs-2":{
+"decks":[
+"ch4-drugs"
+],
+"answer":"Tolerance"
+},
+"ch4-drugs-3":{
+"decks":[
+"ch4-drugs"
+],
+"answer":"Withdrawal"
+},
+"ch4-drugs-4":{
+"decks":[
+"ch4-drugs"
+],
+"answer":"Depressant"
+},
+"ch4-drugs-5":{
+"decks":[
+"ch4-drugs"
+],
+"answer":"Stimulant"
+},
+"ch4-drugs-6":{
+"decks":[
+"ch4-drugs"
+],
+"answer":"Methamphetamine"
+},
+"ch4-drugs-7":{
+"decks":[
+"ch4-drugs"
+],
+"answer":"Hallucinogen"
+},
+"ch4-drugs-8":{
+"decks":[
+"ch4-drugs"
+],
+"answer":"Opiate/opioid"
+},
+"ch4-drugs-9":{
+"decks":[
+"ch4-drugs"
+],
+"answer":"Codeine"
+},
+"ch4-rhythms-0":{
+"decks":[
+"ch4-rhythms"
+],
+"answer":"Consciousness"
+},
+"ch4-rhythms-1":{
+"decks":[
+"ch4-rhythms"
+],
+"answer":"Wakefulness"
+},
+"ch4-rhythms-10":{
+"decks":[
+"ch4-rhythms"
+],
+"answer":"Jet lag"
+},
+"ch4-rhythms-11":{
+"decks":[
+"ch4-rhythms"
+],
+"answer":"Rotating shift work"
+},
+"ch4-rhythms-12":{
+"decks":[
+"ch4-rhythms"
+],
+"answer":"Sleep debt"
+},
+"ch4-rhythms-13":{
+"decks":[
+"ch4-rhythms"
+],
+"answer":"Sleep rebound"
+},
+"ch4-rhythms-14":{
+"decks":[
+"ch4-rhythms"
+],
+"answer":"Evolutionary psychology"
+},
+"ch4-rhythms-15":{
+"decks":[
+"ch4-rhythms"
+],
+"answer":"Meta-analysis"
+},
+"ch4-rhythms-2":{
+"decks":[
+"ch4-rhythms"
+],
+"answer":"Sleep"
+},
+"ch4-rhythms-3":{
+"decks":[
+"ch4-rhythms"
+],
+"answer":"Biological rhythm"
+},
+"ch4-rhythms-4":{
+"decks":[
+"ch4-rhythms"
+],
+"answer":"Circadian rhythm"
+},
+"ch4-rhythms-5":{
+"decks":[
+"ch4-rhythms"
+],
+"answer":"Homeostasis"
+},
+"ch4-rhythms-6":{
+"decks":[
+"ch4-rhythms"
+],
+"answer":"Sleep regulation"
+},
+"ch4-rhythms-7":{
+"decks":[
+"ch4-rhythms"
+],
+"answer":"Suprachiasmatic nucleus"
+},
+"ch4-rhythms-8":{
+"decks":[
+"ch4-rhythms"
+],
+"answer":"Pineal gland"
+},
+"ch4-rhythms-9":{
+"decks":[
+"ch4-rhythms"
+],
+"answer":"Melatonin"
+},
+"ch4-stages-0":{
+"decks":[
+"ch4-stages"
+],
+"answer":"Beta wave"
+},
+"ch4-stages-1":{
+"decks":[
+"ch4-stages"
+],
+"answer":"Alpha wave"
+},
+"ch4-stages-10":{
+"decks":[
+"ch4-stages"
+],
+"answer":"K-complex"
+},
+"ch4-stages-11":{
+"decks":[
+"ch4-stages"
+],
+"answer":"Manifest content"
+},
+"ch4-stages-12":{
+"decks":[
+"ch4-stages"
+],
+"answer":"Latent content"
+},
+"ch4-stages-13":{
+"decks":[
+"ch4-stages"
+],
+"answer":"Collective unconscious"
+},
+"ch4-stages-14":{
+"decks":[
+"ch4-stages"
+],
+"answer":"Lucid dream"
+},
+"ch4-stages-2":{
+"decks":[
+"ch4-stages"
+],
+"answer":"Theta wave"
+},
+"ch4-stages-3":{
+"decks":[
+"ch4-stages"
+],
+"answer":"Delta wave"
+},
+"ch4-stages-4":{
+"decks":[
+"ch4-stages"
+],
+"answer":"Non-REM"
+},
+"ch4-stages-5":{
+"decks":[
+"ch4-stages"
+],
+"answer":"Rapid eye movement sleep"
+},
+"ch4-stages-6":{
+"decks":[
+"ch4-stages"
+],
+"answer":"Stage 1 sleep"
+},
+"ch4-stages-7":{
+"decks":[
+"ch4-stages"
+],
+"answer":"Stage 2 sleep"
+},
+"ch4-stages-8":{
+"decks":[
+"ch4-stages"
+],
+"answer":"Stage 3 sleep"
+},
+"ch4-stages-9":{
+"decks":[
+"ch4-stages"
+],
+"answer":"Sleep spindle"
+},
+"ch5-basics-0":{
+"decks":[
+"ch5-basics"
+],
+"answer":"Sensation"
+},
+"ch5-basics-1":{
+"decks":[
+"ch5-basics"
+],
+"answer":"Perception"
+},
+"ch5-basics-10":{
+"decks":[
+"ch5-basics"
+],
+"answer":"Top-down processing"
+},
+"ch5-basics-11":{
+"decks":[
+"ch5-basics"
+],
+"answer":"Perceptual hypothesis"
+},
+"ch5-basics-12":{
+"decks":[
+"ch5-basics"
+],
+"answer":"Nociception"
+},
+"ch5-basics-13":{
+"decks":[
+"ch5-basics"
+],
+"answer":"Thermoception"
+},
+"ch5-basics-14":{
+"decks":[
+"ch5-basics"
+],
+"answer":"Kinesthesia"
+},
+"ch5-basics-15":{
+"decks":[
+"ch5-basics"
+],
+"answer":"Proprioception"
+},
+"ch5-basics-16":{
+"decks":[
+"ch5-basics"
+],
+"answer":"Vestibular sense"
+},
+"ch5-basics-2":{
+"decks":[
+"ch5-basics"
+],
+"answer":"Transduction"
+},
+"ch5-basics-3":{
+"decks":[
+"ch5-basics"
+],
+"answer":"Absolute threshold"
+},
+"ch5-basics-4":{
+"decks":[
+"ch5-basics"
+],
+"answer":"Subliminal message"
+},
+"ch5-basics-5":{
+"decks":[
+"ch5-basics"
+],
+"answer":"Just noticeable difference"
+},
+"ch5-basics-6":{
+"decks":[
+"ch5-basics"
+],
+"answer":"Signal detection theory"
+},
+"ch5-basics-7":{
+"decks":[
+"ch5-basics"
+],
+"answer":"Sensory adaptation"
+},
+"ch5-basics-8":{
+"decks":[
+"ch5-basics"
+],
+"answer":"Inattentional blindness"
+},
+"ch5-basics-9":{
+"decks":[
+"ch5-basics"
+],
+"answer":"Bottom-up processing"
+},
+"ch5-ear-0":{
+"decks":[
+"ch5-ear"
+],
+"answer":"Pinna"
+},
+"ch5-ear-1":{
+"decks":[
+"ch5-ear"
+],
+"answer":"Tympanic membrane"
+},
+"ch5-ear-2":{
+"decks":[
+"ch5-ear"
+],
+"answer":"Ossicles"
+},
+"ch5-ear-3":{
+"decks":[
+"ch5-ear"
+],
+"answer":"Malleus"
+},
+"ch5-ear-4":{
+"decks":[
+"ch5-ear"
+],
+"answer":"Incus"
+},
+"ch5-ear-5":{
+"decks":[
+"ch5-ear"
+],
+"answer":"Stapes"
+},
+"ch5-ear-6":{
+"decks":[
+"ch5-ear"
+],
+"answer":"Cochlea"
+},
+"ch5-ear-7":{
+"decks":[
+"ch5-ear"
+],
+"answer":"Basilar membrane"
+},
+"ch5-ear-8":{
+"decks":[
+"ch5-ear"
+],
+"answer":"Hair cell"
+},
+"ch5-eye-0":{
+"decks":[
+"ch5-eye"
+],
+"answer":"Cornea"
+},
+"ch5-eye-1":{
+"decks":[
+"ch5-eye"
+],
+"answer":"Pupil"
+},
+"ch5-eye-10":{
+"decks":[
+"ch5-eye"
+],
+"answer":"Optic nerve"
+},
+"ch5-eye-11":{
+"decks":[
+"ch5-eye"
+],
+"answer":"Optic chiasm"
+},
+"ch5-eye-2":{
+"decks":[
+"ch5-eye"
+],
+"answer":"Iris"
+},
+"ch5-eye-3":{
+"decks":[
+"ch5-eye"
+],
+"answer":"Lens"
+},
+"ch5-eye-4":{
+"decks":[
+"ch5-eye"
+],
+"answer":"Retina"
+},
+"ch5-eye-5":{
+"decks":[
+"ch5-eye"
+],
+"answer":"Fovea"
+},
+"ch5-eye-6":{
+"decks":[
+"ch5-eye"
+],
+"answer":"Photoreceptor"
+},
+"ch5-eye-7":{
+"decks":[
+"ch5-eye"
+],
+"answer":"Rod"
+},
+"ch5-eye-8":{
+"decks":[
+"ch5-eye"
+],
+"answer":"Cone"
+},
+"ch5-eye-9":{
+"decks":[
+"ch5-eye"
+],
+"answer":"Blind spot"
+},
+"ch5-hearing-0":{
+"decks":[
+"ch5-hearing"
+],
+"answer":"Temporal theory of pitch perception"
+},
+"ch5-hearing-1":{
+"decks":[
+"ch5-hearing"
+],
+"answer":"Place theory of pitch perception"
+},
+"ch5-hearing-10":{
+"decks":[
+"ch5-hearing"
+],
+"answer":"Ménière's disease"
+},
+"ch5-hearing-11":{
+"decks":[
+"ch5-hearing"
+],
+"answer":"Vertigo"
+},
+"ch5-hearing-12":{
+"decks":[
+"ch5-hearing"
+],
+"answer":"Cochlear implant"
+},
+"ch5-hearing-2":{
+"decks":[
+"ch5-hearing"
+],
+"answer":"Monaural cue"
+},
+"ch5-hearing-3":{
+"decks":[
+"ch5-hearing"
+],
+"answer":"Binaural cue"
+},
+"ch5-hearing-4":{
+"decks":[
+"ch5-hearing"
+],
+"answer":"Interaural level difference"
+},
+"ch5-hearing-5":{
+"decks":[
+"ch5-hearing"
+],
+"answer":"Interaural timing difference"
+},
+"ch5-hearing-6":{
+"decks":[
+"ch5-hearing"
+],
+"answer":"Deafness"
+},
+"ch5-hearing-7":{
+"decks":[
+"ch5-hearing"
+],
+"answer":"Congenital deafness"
+},
+"ch5-hearing-8":{
+"decks":[
+"ch5-hearing"
+],
+"answer":"Conductive hearing loss"
+},
+"ch5-hearing-9":{
+"decks":[
+"ch5-hearing"
+],
+"answer":"Sensorineural hearing loss"
+},
+"ch5-perception-0":{
+"decks":[
+"ch5-perception"
+],
+"answer":"Gestalt psychology"
+},
+"ch5-perception-1":{
+"decks":[
+"ch5-perception"
+],
+"answer":"Figure-ground relationship"
+},
+"ch5-perception-10":{
+"decks":[
+"ch5-perception"
+],
+"answer":"Monocular cue"
+},
+"ch5-perception-11":{
+"decks":[
+"ch5-perception"
+],
+"answer":"Linear perspective"
+},
+"ch5-perception-12":{
+"decks":[
+"ch5-perception"
+],
+"answer":"Trichromatic theory of color perception"
+},
+"ch5-perception-13":{
+"decks":[
+"ch5-perception"
+],
+"answer":"Opponent-process theory of color perception"
+},
+"ch5-perception-14":{
+"decks":[
+"ch5-perception"
+],
+"answer":"Afterimage"
+},
+"ch5-perception-2":{
+"decks":[
+"ch5-perception"
+],
+"answer":"Proximity"
+},
+"ch5-perception-3":{
+"decks":[
+"ch5-perception"
+],
+"answer":"Similarity"
+},
+"ch5-perception-4":{
+"decks":[
+"ch5-perception"
+],
+"answer":"Good continuation"
+},
+"ch5-perception-5":{
+"decks":[
+"ch5-perception"
+],
+"answer":"Closure"
+},
+"ch5-perception-6":{
+"decks":[
+"ch5-perception"
+],
+"answer":"Pattern perception"
+},
+"ch5-perception-7":{
+"decks":[
+"ch5-perception"
+],
+"answer":"Depth perception"
+},
+"ch5-perception-8":{
+"decks":[
+"ch5-perception"
+],
+"answer":"Binocular cue"
+},
+"ch5-perception-9":{
+"decks":[
+"ch5-perception"
+],
+"answer":"Binocular disparity"
+},
+"ch5-senses-0":{
+"decks":[
+"ch5-senses"
+],
+"answer":"Taste bud"
+},
+"ch5-senses-1":{
+"decks":[
+"ch5-senses"
+],
+"answer":"Umami"
+},
+"ch5-senses-10":{
+"decks":[
+"ch5-senses"
+],
+"answer":"Neuropathic pain"
+},
+"ch5-senses-11":{
+"decks":[
+"ch5-senses"
+],
+"answer":"Congenital insensitivity to pain"
+},
+"ch5-senses-2":{
+"decks":[
+"ch5-senses"
+],
+"answer":"Olfactory receptor"
+},
+"ch5-senses-3":{
+"decks":[
+"ch5-senses"
+],
+"answer":"Olfactory bulb"
+},
+"ch5-senses-4":{
+"decks":[
+"ch5-senses"
+],
+"answer":"Pheromone"
+},
+"ch5-senses-5":{
+"decks":[
+"ch5-senses"
+],
+"answer":"Meissner’s corpuscle"
+},
+"ch5-senses-6":{
+"decks":[
+"ch5-senses"
+],
+"answer":"Pacinian corpuscle"
+},
+"ch5-senses-7":{
+"decks":[
+"ch5-senses"
+],
+"answer":"Merkel’s disk"
+},
+"ch5-senses-8":{
+"decks":[
+"ch5-senses"
+],
+"answer":"Ruffini corpuscle"
+},
+"ch5-senses-9":{
+"decks":[
+"ch5-senses"
+],
+"answer":"Inflammatory pain"
+},
+"ch5-waves-0":{
+"decks":[
+"ch5-waves"
+],
+"answer":"Amplitude"
+},
+"ch5-waves-1":{
+"decks":[
+"ch5-waves"
+],
+"answer":"Peak"
+},
+"ch5-waves-10":{
+"decks":[
+"ch5-waves"
+],
+"answer":"Timbre"
+},
+"ch5-waves-2":{
+"decks":[
+"ch5-waves"
+],
+"answer":"Trough"
+},
+"ch5-waves-3":{
+"decks":[
+"ch5-waves"
+],
+"answer":"Wavelength"
+},
+"ch5-waves-4":{
+"decks":[
+"ch5-waves"
+],
+"answer":"Frequency"
+},
+"ch5-waves-5":{
+"decks":[
+"ch5-waves"
+],
+"answer":"Hertz"
+},
+"ch5-waves-6":{
+"decks":[
+"ch5-waves"
+],
+"answer":"Electromagnetic spectrum"
+},
+"ch5-waves-7":{
+"decks":[
+"ch5-waves"
+],
+"answer":"Visible spectrum"
+},
+"ch5-waves-8":{
+"decks":[
+"ch5-waves"
+],
+"answer":"Decibel"
+},
+"ch5-waves-9":{
+"decks":[
+"ch5-waves"
+],
+"answer":"Pitch"
+},
+"ch6-classical-0":{
+"decks":[
+"ch6-classical"
+],
+"answer":"Unconditioned stimulus"
+},
+"ch6-classical-1":{
+"decks":[
+"ch6-classical"
+],
+"answer":"Unconditioned response"
+},
+"ch6-classical-10":{
+"decks":[
+"ch6-classical"
+],
+"answer":"Higher-order conditioning"
+},
+"ch6-classical-2":{
+"decks":[
+"ch6-classical"
+],
+"answer":"Neutral stimulus"
+},
+"ch6-classical-3":{
+"decks":[
+"ch6-classical"
+],
+"answer":"Conditioned stimulus"
+},
+"ch6-classical-4":{
+"decks":[
+"ch6-classical"
+],
+"answer":"Conditioned response"
+},
+"ch6-classical-5":{
+"decks":[
+"ch6-classical"
+],
+"answer":"Acquisition"
+},
+"ch6-classical-6":{
+"decks":[
+"ch6-classical"
+],
+"answer":"Extinction"
+},
+"ch6-classical-7":{
+"decks":[
+"ch6-classical"
+],
+"answer":"Spontaneous recovery"
+},
+"ch6-classical-8":{
+"decks":[
+"ch6-classical"
+],
+"answer":"Stimulus generalization"
+},
+"ch6-classical-9":{
+"decks":[
+"ch6-classical"
+],
+"answer":"Stimulus discrimination"
+},
+"ch6-kinds-0":{
+"decks":[
+"ch6-kinds"
+],
+"answer":"Learning"
+},
+"ch6-kinds-1":{
+"decks":[
+"ch6-kinds"
+],
+"answer":"Reflex"
+},
+"ch6-kinds-2":{
+"decks":[
+"ch6-kinds"
+],
+"answer":"Instinct"
+},
+"ch6-kinds-3":{
+"decks":[
+"ch6-kinds"
+],
+"answer":"Associative learning"
+},
+"ch6-kinds-4":{
+"decks":[
+"ch6-kinds"
+],
+"answer":"Classical conditioning"
+},
+"ch6-kinds-5":{
+"decks":[
+"ch6-kinds"
+],
+"answer":"Operant conditioning"
+},
+"ch6-kinds-6":{
+"decks":[
+"ch6-kinds"
+],
+"answer":"Observational learning"
+},
+"ch6-kinds-7":{
+"decks":[
+"ch6-kinds"
+],
+"answer":"Reinforcement"
+},
+"ch6-kinds-8":{
+"decks":[
+"ch6-kinds"
+],
+"answer":"Punishment"
+},
+"ch6-reinforcement-0":{
+"decks":[
+"ch6-reinforcement"
+],
+"answer":"Law of effect"
+},
+"ch6-reinforcement-1":{
+"decks":[
+"ch6-reinforcement"
+],
+"answer":"Radical behaviorism"
+},
+"ch6-reinforcement-2":{
+"decks":[
+"ch6-reinforcement"
+],
+"answer":"Positive reinforcement"
+},
+"ch6-reinforcement-3":{
+"decks":[
+"ch6-reinforcement"
+],
+"answer":"Negative reinforcement"
+},
+"ch6-reinforcement-4":{
+"decks":[
+"ch6-reinforcement"
+],
+"answer":"Positive punishment"
+},
+"ch6-reinforcement-5":{
+"decks":[
+"ch6-reinforcement"
+],
+"answer":"Negative punishment"
+},
+"ch6-reinforcement-6":{
+"decks":[
+"ch6-reinforcement"
+],
+"answer":"Primary reinforcer"
+},
+"ch6-reinforcement-7":{
+"decks":[
+"ch6-reinforcement"
+],
+"answer":"Secondary reinforcer"
+},
+"ch6-reinforcement-8":{
+"decks":[
+"ch6-reinforcement"
+],
+"answer":"Shaping"
+},
+"ch6-schedules-0":{
+"decks":[
+"ch6-schedules"
+],
+"answer":"Continuous reinforcement"
+},
+"ch6-schedules-1":{
+"decks":[
+"ch6-schedules"
+],
+"answer":"Partial reinforcement"
+},
+"ch6-schedules-10":{
+"decks":[
+"ch6-schedules"
+],
+"answer":"Vicarious punishment"
+},
+"ch6-schedules-2":{
+"decks":[
+"ch6-schedules"
+],
+"answer":"Fixed interval reinforcement schedule"
+},
+"ch6-schedules-3":{
+"decks":[
+"ch6-schedules"
+],
+"answer":"Variable interval reinforcement schedule"
+},
+"ch6-schedules-4":{
+"decks":[
+"ch6-schedules"
+],
+"answer":"Fixed ratio reinforcement schedule"
+},
+"ch6-schedules-5":{
+"decks":[
+"ch6-schedules"
+],
+"answer":"Variable ratio reinforcement schedule"
+},
+"ch6-schedules-6":{
+"decks":[
+"ch6-schedules"
+],
+"answer":"Latent learning"
+},
+"ch6-schedules-7":{
+"decks":[
+"ch6-schedules"
+],
+"answer":"Cognitive map"
+},
+"ch6-schedules-8":{
+"decks":[
+"ch6-schedules"
+],
+"answer":"Model"
+},
+"ch6-schedules-9":{
+"decks":[
+"ch6-schedules"
+],
+"answer":"Vicarious reinforcement"
+},
+"ch7-concepts-0":{
+"decks":[
+"ch7-concepts"
+],
+"answer":"Cognition"
+},
+"ch7-concepts-1":{
+"decks":[
+"ch7-concepts"
+],
+"answer":"Cognitive psychology"
+},
+"ch7-concepts-2":{
+"decks":[
+"ch7-concepts"
+],
+"answer":"Concept"
+},
+"ch7-concepts-3":{
+"decks":[
+"ch7-concepts"
+],
+"answer":"Prototype"
+},
+"ch7-concepts-4":{
+"decks":[
+"ch7-concepts"
+],
+"answer":"Natural concept"
+},
+"ch7-concepts-5":{
+"decks":[
+"ch7-concepts"
+],
+"answer":"Artificial concept"
+},
+"ch7-concepts-6":{
+"decks":[
+"ch7-concepts"
+],
+"answer":"Schema"
+},
+"ch7-concepts-7":{
+"decks":[
+"ch7-concepts"
+],
+"answer":"Role schema"
+},
+"ch7-concepts-8":{
+"decks":[
+"ch7-concepts"
+],
+"answer":"Event schema"
+},
+"ch7-intelligence-0":{
+"decks":[
+"ch7-intelligence"
+],
+"answer":"Fluid intelligence"
+},
+"ch7-intelligence-1":{
+"decks":[
+"ch7-intelligence"
+],
+"answer":"Crystallized intelligence"
+},
+"ch7-intelligence-10":{
+"decks":[
+"ch7-intelligence"
+],
+"answer":"Divergent thinking"
+},
+"ch7-intelligence-11":{
+"decks":[
+"ch7-intelligence"
+],
+"answer":"Convergent thinking"
+},
+"ch7-intelligence-2":{
+"decks":[
+"ch7-intelligence"
+],
+"answer":"Triarchic theory of intelligence"
+},
+"ch7-intelligence-3":{
+"decks":[
+"ch7-intelligence"
+],
+"answer":"Analytical intelligence"
+},
+"ch7-intelligence-4":{
+"decks":[
+"ch7-intelligence"
+],
+"answer":"Creative intelligence"
+},
+"ch7-intelligence-5":{
+"decks":[
+"ch7-intelligence"
+],
+"answer":"Practical intelligence"
+},
+"ch7-intelligence-6":{
+"decks":[
+"ch7-intelligence"
+],
+"answer":"Multiple Intelligences Theory"
+},
+"ch7-intelligence-7":{
+"decks":[
+"ch7-intelligence"
+],
+"answer":"Emotional intelligence"
+},
+"ch7-intelligence-8":{
+"decks":[
+"ch7-intelligence"
+],
+"answer":"Cultural intelligence"
+},
+"ch7-intelligence-9":{
+"decks":[
+"ch7-intelligence"
+],
+"answer":"Creativity"
+},
+"ch7-language-0":{
+"decks":[
+"ch7-language"
+],
+"answer":"Language"
+},
+"ch7-language-1":{
+"decks":[
+"ch7-language"
+],
+"answer":"Lexicon"
+},
+"ch7-language-2":{
+"decks":[
+"ch7-language"
+],
+"answer":"Grammar"
+},
+"ch7-language-3":{
+"decks":[
+"ch7-language"
+],
+"answer":"Phoneme"
+},
+"ch7-language-4":{
+"decks":[
+"ch7-language"
+],
+"answer":"Morpheme"
+},
+"ch7-language-5":{
+"decks":[
+"ch7-language"
+],
+"answer":"Semantics"
+},
+"ch7-language-6":{
+"decks":[
+"ch7-language"
+],
+"answer":"Syntax"
+},
+"ch7-language-7":{
+"decks":[
+"ch7-language"
+],
+"answer":"Overgeneralization"
+},
+"ch7-measures-0":{
+"decks":[
+"ch7-measures"
+],
+"answer":"Intelligence quotient"
+},
+"ch7-measures-1":{
+"decks":[
+"ch7-measures"
+],
+"answer":"Standardization"
+},
+"ch7-measures-2":{
+"decks":[
+"ch7-measures"
+],
+"answer":"Norming"
+},
+"ch7-measures-3":{
+"decks":[
+"ch7-measures"
+],
+"answer":"Representative sample"
+},
+"ch7-measures-4":{
+"decks":[
+"ch7-measures"
+],
+"answer":"Standard deviation"
+},
+"ch7-measures-5":{
+"decks":[
+"ch7-measures"
+],
+"answer":"Flynn effect"
+},
+"ch7-measures-6":{
+"decks":[
+"ch7-measures"
+],
+"answer":"Range of reaction"
+},
+"ch7-measures-7":{
+"decks":[
+"ch7-measures"
+],
+"answer":"Dyslexia"
+},
+"ch7-measures-8":{
+"decks":[
+"ch7-measures"
+],
+"answer":"Dysgraphia"
+},
+"ch7-measures-9":{
+"decks":[
+"ch7-measures"
+],
+"answer":"Dyscalculia"
+},
+"ch7-problems-0":{
+"decks":[
+"ch7-problems"
+],
+"answer":"Problem-solving strategy"
+},
+"ch7-problems-1":{
+"decks":[
+"ch7-problems"
+],
+"answer":"Trial and error"
+},
+"ch7-problems-10":{
+"decks":[
+"ch7-problems"
+],
+"answer":"Representative bias"
+},
+"ch7-problems-11":{
+"decks":[
+"ch7-problems"
+],
+"answer":"Availability heuristic"
+},
+"ch7-problems-2":{
+"decks":[
+"ch7-problems"
+],
+"answer":"Algorithm"
+},
+"ch7-problems-3":{
+"decks":[
+"ch7-problems"
+],
+"answer":"Heuristic"
+},
+"ch7-problems-4":{
+"decks":[
+"ch7-problems"
+],
+"answer":"Working backwards"
+},
+"ch7-problems-5":{
+"decks":[
+"ch7-problems"
+],
+"answer":"Mental set"
+},
+"ch7-problems-6":{
+"decks":[
+"ch7-problems"
+],
+"answer":"Functional fixedness"
+},
+"ch7-problems-7":{
+"decks":[
+"ch7-problems"
+],
+"answer":"Anchoring bias"
+},
+"ch7-problems-8":{
+"decks":[
+"ch7-problems"
+],
+"answer":"Confirmation bias"
+},
+"ch7-problems-9":{
+"decks":[
+"ch7-problems"
+],
+"answer":"Hindsight bias"
+},
+"ch8-brain-0":{
+"decks":[
+"ch8-brain"
+],
+"answer":"Engram"
+},
+"ch8-brain-1":{
+"decks":[
+"ch8-brain"
+],
+"answer":"Equipotentiality hypothesis"
+},
+"ch8-brain-2":{
+"decks":[
+"ch8-brain"
+],
+"answer":"Arousal theory"
+},
+"ch8-brain-3":{
+"decks":[
+"ch8-brain"
+],
+"answer":"Flashbulb memory"
+},
+"ch8-brain-4":{
+"decks":[
+"ch8-brain"
+],
+"answer":"Construction"
+},
+"ch8-brain-5":{
+"decks":[
+"ch8-brain"
+],
+"answer":"Reconstruction"
+},
+"ch8-brain-6":{
+"decks":[
+"ch8-brain"
+],
+"answer":"Memory-enhancing strategy"
+},
+"ch8-brain-7":{
+"decks":[
+"ch8-brain"
+],
+"answer":"Chunking"
+},
+"ch8-brain-8":{
+"decks":[
+"ch8-brain"
+],
+"answer":"Mnemonic device"
+},
+"ch8-encoding-0":{
+"decks":[
+"ch8-encoding"
+],
+"answer":"Memory"
+},
+"ch8-encoding-1":{
+"decks":[
+"ch8-encoding"
+],
+"answer":"Encoding"
+},
+"ch8-encoding-10":{
+"decks":[
+"ch8-encoding"
+],
+"answer":"Rehearsal"
+},
+"ch8-encoding-11":{
+"decks":[
+"ch8-encoding"
+],
+"answer":"Elaborative rehearsal"
+},
+"ch8-encoding-12":{
+"decks":[
+"ch8-encoding"
+],
+"answer":"Levels of processing"
+},
+"ch8-encoding-13":{
+"decks":[
+"ch8-encoding"
+],
+"answer":"Recall"
+},
+"ch8-encoding-14":{
+"decks":[
+"ch8-encoding"
+],
+"answer":"Recognition"
+},
+"ch8-encoding-15":{
+"decks":[
+"ch8-encoding"
+],
+"answer":"Relearning"
+},
+"ch8-encoding-2":{
+"decks":[
+"ch8-encoding"
+],
+"answer":"Storage"
+},
+"ch8-encoding-3":{
+"decks":[
+"ch8-encoding"
+],
+"answer":"Retrieval"
+},
+"ch8-encoding-4":{
+"decks":[
+"ch8-encoding"
+],
+"answer":"Automatic processing"
+},
+"ch8-encoding-5":{
+"decks":[
+"ch8-encoding"
+],
+"answer":"Effortful processing"
+},
+"ch8-encoding-6":{
+"decks":[
+"ch8-encoding"
+],
+"answer":"Semantic encoding"
+},
+"ch8-encoding-7":{
+"decks":[
+"ch8-encoding"
+],
+"answer":"Visual encoding"
+},
+"ch8-encoding-8":{
+"decks":[
+"ch8-encoding"
+],
+"answer":"Acoustic encoding"
+},
+"ch8-encoding-9":{
+"decks":[
+"ch8-encoding"
+],
+"answer":"Self-reference effect"
+},
+"ch8-forgetting-0":{
+"decks":[
+"ch8-forgetting"
+],
+"answer":"Forgetting"
+},
+"ch8-forgetting-1":{
+"decks":[
+"ch8-forgetting"
+],
+"answer":"Amnesia"
+},
+"ch8-forgetting-10":{
+"decks":[
+"ch8-forgetting"
+],
+"answer":"Persistence"
+},
+"ch8-forgetting-11":{
+"decks":[
+"ch8-forgetting"
+],
+"answer":"Proactive interference"
+},
+"ch8-forgetting-12":{
+"decks":[
+"ch8-forgetting"
+],
+"answer":"Retroactive interference"
+},
+"ch8-forgetting-13":{
+"decks":[
+"ch8-forgetting"
+],
+"answer":"Misinformation effect paradigm"
+},
+"ch8-forgetting-14":{
+"decks":[
+"ch8-forgetting"
+],
+"answer":"False memory syndrome"
+},
+"ch8-forgetting-2":{
+"decks":[
+"ch8-forgetting"
+],
+"answer":"Anterograde amnesia"
+},
+"ch8-forgetting-3":{
+"decks":[
+"ch8-forgetting"
+],
+"answer":"Retrograde amnesia"
+},
+"ch8-forgetting-4":{
+"decks":[
+"ch8-forgetting"
+],
+"answer":"Transience"
+},
+"ch8-forgetting-5":{
+"decks":[
+"ch8-forgetting"
+],
+"answer":"Absentmindedness"
+},
+"ch8-forgetting-6":{
+"decks":[
+"ch8-forgetting"
+],
+"answer":"Blocking"
+},
+"ch8-forgetting-7":{
+"decks":[
+"ch8-forgetting"
+],
+"answer":"Misattribution"
+},
+"ch8-forgetting-8":{
+"decks":[
+"ch8-forgetting"
+],
+"answer":"Suggestibility"
+},
+"ch8-forgetting-9":{
+"decks":[
+"ch8-forgetting"
+],
+"answer":"Bias"
+},
+"ch8-systems-0":{
+"decks":[
+"ch8-systems"
+],
+"answer":"Atkinson-Shiffrin model"
+},
+"ch8-systems-1":{
+"decks":[
+"ch8-systems"
+],
+"answer":"Sensory memory"
+},
+"ch8-systems-2":{
+"decks":[
+"ch8-systems"
+],
+"answer":"Short-term memory"
+},
+"ch8-systems-3":{
+"decks":[
+"ch8-systems"
+],
+"answer":"Long-term memory"
+},
+"ch8-systems-4":{
+"decks":[
+"ch8-systems"
+],
+"answer":"Explicit memory"
+},
+"ch8-systems-5":{
+"decks":[
+"ch8-systems"
+],
+"answer":"Implicit memory"
+},
+"ch8-systems-6":{
+"decks":[
+"ch8-systems"
+],
+"answer":"Declarative memory"
+},
+"ch8-systems-7":{
+"decks":[
+"ch8-systems"
+],
+"answer":"Episodic memory"
+},
+"ch8-systems-8":{
+"decks":[
+"ch8-systems"
+],
+"answer":"Semantic memory"
+},
+"ch8-systems-9":{
+"decks":[
+"ch8-systems"
+],
+"answer":"Procedural memory"
+},
+"ch9-adulthood-0":{
+"decks":[
+"ch9-adulthood"
+],
+"answer":"Emerging adulthood"
+},
+"ch9-adulthood-1":{
+"decks":[
+"ch9-adulthood"
+],
+"answer":"Socioemotional selectivity theory"
+},
+"ch9-adulthood-2":{
+"decks":[
+"ch9-adulthood"
+],
+"answer":"Hospice"
+},
+"ch9-adulthood-3":{
+"decks":[
+"ch9-adulthood"
+],
+"answer":"Advance directive"
+},
+"ch9-adulthood-4":{
+"decks":[
+"ch9-adulthood"
+],
+"answer":"Living will"
+},
+"ch9-adulthood-5":{
+"decks":[
+"ch9-adulthood"
+],
+"answer":"Health care proxy"
+},
+"ch9-adulthood-6":{
+"decks":[
+"ch9-adulthood"
+],
+"answer":"Do not resuscitate"
+},
+"ch9-attachment-0":{
+"decks":[
+"ch9-attachment"
+],
+"answer":"Attachment"
+},
+"ch9-attachment-1":{
+"decks":[
+"ch9-attachment"
+],
+"answer":"Secure base"
+},
+"ch9-attachment-2":{
+"decks":[
+"ch9-attachment"
+],
+"answer":"Secure attachment"
+},
+"ch9-attachment-3":{
+"decks":[
+"ch9-attachment"
+],
+"answer":"Avoidant attachment"
+},
+"ch9-attachment-4":{
+"decks":[
+"ch9-attachment"
+],
+"answer":"Resistant attachment"
+},
+"ch9-attachment-5":{
+"decks":[
+"ch9-attachment"
+],
+"answer":"Disorganized attachment"
+},
+"ch9-attachment-6":{
+"decks":[
+"ch9-attachment"
+],
+"answer":"Authoritative parenting style"
+},
+"ch9-attachment-7":{
+"decks":[
+"ch9-attachment"
+],
+"answer":"Authoritarian parenting style"
+},
+"ch9-attachment-8":{
+"decks":[
+"ch9-attachment"
+],
+"answer":"Permissive parenting style"
+},
+"ch9-attachment-9":{
+"decks":[
+"ch9-attachment"
+],
+"answer":"Uninvolved parenting style"
+},
+"ch9-basics-0":{
+"decks":[
+"ch9-basics"
+],
+"answer":"Physical development"
+},
+"ch9-basics-1":{
+"decks":[
+"ch9-basics"
+],
+"answer":"Cognitive development"
+},
+"ch9-basics-10":{
+"decks":[
+"ch9-basics"
+],
+"answer":"Motor skills"
+},
+"ch9-basics-11":{
+"decks":[
+"ch9-basics"
+],
+"answer":"Gross motor skills"
+},
+"ch9-basics-12":{
+"decks":[
+"ch9-basics"
+],
+"answer":"Fine motor skills"
+},
+"ch9-basics-13":{
+"decks":[
+"ch9-basics"
+],
+"answer":"Newborn reflexes"
+},
+"ch9-basics-2":{
+"decks":[
+"ch9-basics"
+],
+"answer":"Psychosocial development"
+},
+"ch9-basics-3":{
+"decks":[
+"ch9-basics"
+],
+"answer":"Normative approach"
+},
+"ch9-basics-4":{
+"decks":[
+"ch9-basics"
+],
+"answer":"Developmental milestone"
+},
+"ch9-basics-5":{
+"decks":[
+"ch9-basics"
+],
+"answer":"Continuous development"
+},
+"ch9-basics-6":{
+"decks":[
+"ch9-basics"
+],
+"answer":"Discontinuous development"
+},
+"ch9-basics-7":{
+"decks":[
+"ch9-basics"
+],
+"answer":"Nature"
+},
+"ch9-basics-8":{
+"decks":[
+"ch9-basics"
+],
+"answer":"Nurture"
+},
+"ch9-basics-9":{
+"decks":[
+"ch9-basics"
+],
+"answer":"Temperament"
+},
+"ch9-prenatal-0":{
+"decks":[
+"ch9-prenatal"
+],
+"answer":"Conception"
+},
+"ch9-prenatal-1":{
+"decks":[
+"ch9-prenatal"
+],
+"answer":"Zygote"
+},
+"ch9-prenatal-10":{
+"decks":[
+"ch9-prenatal"
+],
+"answer":"Secondary sexual characteristics"
+},
+"ch9-prenatal-11":{
+"decks":[
+"ch9-prenatal"
+],
+"answer":"Adrenarche"
+},
+"ch9-prenatal-12":{
+"decks":[
+"ch9-prenatal"
+],
+"answer":"Gonadarche"
+},
+"ch9-prenatal-13":{
+"decks":[
+"ch9-prenatal"
+],
+"answer":"Menarche"
+},
+"ch9-prenatal-14":{
+"decks":[
+"ch9-prenatal"
+],
+"answer":"Spermarche"
+},
+"ch9-prenatal-2":{
+"decks":[
+"ch9-prenatal"
+],
+"answer":"Mitosis"
+},
+"ch9-prenatal-3":{
+"decks":[
+"ch9-prenatal"
+],
+"answer":"Embryo"
+},
+"ch9-prenatal-4":{
+"decks":[
+"ch9-prenatal"
+],
+"answer":"Placenta"
+},
+"ch9-prenatal-5":{
+"decks":[
+"ch9-prenatal"
+],
+"answer":"Critical period"
+},
+"ch9-prenatal-6":{
+"decks":[
+"ch9-prenatal"
+],
+"answer":"Teratogen"
+},
+"ch9-prenatal-7":{
+"decks":[
+"ch9-prenatal"
+],
+"answer":"Prenatal care"
+},
+"ch9-prenatal-8":{
+"decks":[
+"ch9-prenatal"
+],
+"answer":"Adolescence"
+},
+"ch9-prenatal-9":{
+"decks":[
+"ch9-prenatal"
+],
+"answer":"Primary sexual characteristics"
+},
+"ch9-theories-0":{
+"decks":[
+"ch9-theories"
+],
+"answer":"Psychosexual development"
+},
+"ch9-theories-1":{
+"decks":[
+"ch9-theories"
+],
+"answer":"Psychosocial development"
+},
+"ch9-theories-10":{
+"decks":[
+"ch9-theories"
+],
+"answer":"Conservation"
+},
+"ch9-theories-11":{
+"decks":[
+"ch9-theories"
+],
+"answer":"Reversibility"
+},
+"ch9-theories-12":{
+"decks":[
+"ch9-theories"
+],
+"answer":"Formal operational stage"
+},
+"ch9-theories-13":{
+"decks":[
+"ch9-theories"
+],
+"answer":"Stage of moral reasoning"
+},
+"ch9-theories-14":{
+"decks":[
+"ch9-theories"
+],
+"answer":"Cognitive empathy"
+},
+"ch9-theories-2":{
+"decks":[
+"ch9-theories"
+],
+"answer":"Schema"
+},
+"ch9-theories-3":{
+"decks":[
+"ch9-theories"
+],
+"answer":"Assimilation"
+},
+"ch9-theories-4":{
+"decks":[
+"ch9-theories"
+],
+"answer":"Accommodation"
+},
+"ch9-theories-5":{
+"decks":[
+"ch9-theories"
+],
+"answer":"Sensorimotor stage"
+},
+"ch9-theories-6":{
+"decks":[
+"ch9-theories"
+],
+"answer":"Object permanence"
+},
+"ch9-theories-7":{
+"decks":[
+"ch9-theories"
+],
+"answer":"Preoperational stage"
+},
+"ch9-theories-8":{
+"decks":[
+"ch9-theories"
+],
+"answer":"Egocentrism"
+},
+"ch9-theories-9":{
+"decks":[
+"ch9-theories"
+],
+"answer":"Concrete operational stage"
+}
+},
+"retired":{}
+}
