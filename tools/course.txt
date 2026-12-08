@@ -4,7 +4,7 @@ short: 101% Psych
 slug: psych101
 textbook: OpenStax Psychology 2e
 description: A trivia-style study game for introductory psychology, built from OpenStax Psychology 2e.
-version: 1.1.0
+version: 1.2.0
 figure_label: OpenStax Figure
 bone_groups: no
 @unit ch1 | Unit 1 - Introduction to Psychology

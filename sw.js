@@ -1,9 +1,9 @@
-/* 101% Psychology service worker (v1.1.0).
+/* 101% Psychology service worker (v1.2.0).
    Keeps the app shell so the home-screen icon opens without a connection.
    The page itself is network-first, so a new version is never shadowed by an old cache.
    Figures are deliberately NOT cached: 500+ images would crowd the device's storage,
    and crowded storage is what gets a save evicted. */
-const CACHE = "psych101-shell-v1.1.0";
+const CACHE = "psych101-shell-v1.2.0";
 
 self.addEventListener("install", () => self.skipWaiting());
 
